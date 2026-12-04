@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/77b2901 */
+/* see https://github.com/caltechlibrary/libguine/commit/f3c6a8d */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -94,6 +94,10 @@ body {
 .btn-primary:visited:focus,
 .btn-primary:visited:active {
   color: #fff;
+}
+
+#s-ui-cc-msg a {
+  color: white;
 }
 
 /* libcal/_base.scss */
