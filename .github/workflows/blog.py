@@ -28,7 +28,10 @@ def fetch(url):
 
 
 def strip_html(raw):
-    text = html.unescape(bleach.clean(raw or "", tags=[], strip=True))
+    soup = BeautifulSoup(raw or "", "html.parser")
+    for caption in soup.find_all("figcaption"):
+        caption.decompose()
+    text = html.unescape(bleach.clean(str(soup), tags=[], strip=True))
     return re.sub(r"\s+", " ", text).strip()
 
 
