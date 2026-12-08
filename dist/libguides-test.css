@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/0fac914 */
+/* see https://github.com/caltechlibrary/libguine/commit/b848cf2 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -154,12 +154,12 @@ body {
 }
 
 .alert-success {
-  background-color: #ccdedc;
-  border: none;
-  color: #005851;
+  --bs-alert-bg: var(--cl-status-success-bg);
+  --bs-alert-color: var(--cl-status-text);
+  --bs-alert-link-color: var(--cl-status-text);
+  --bs-alert-border-color: transparent;
 }
 .alert-success .alert-link {
-  color: #002522 !important;
   text-decoration: underline;
 }
 .alert-success .alert-link:focus, .alert-success .alert-link:hover {
@@ -167,12 +167,12 @@ body {
 }
 
 .alert-info {
-  background-color: #cdd5da;
-  border: none;
-  color: #062e47;
+  --bs-alert-bg: var(--cl-status-info-bg);
+  --bs-alert-color: var(--cl-status-text);
+  --bs-alert-link-color: var(--cl-status-text);
+  --bs-alert-border-color: transparent;
 }
 .alert-info .alert-link {
-  color: #021018 !important;
   text-decoration: underline;
 }
 .alert-info .alert-link:focus, .alert-info .alert-link:hover {
@@ -180,12 +180,12 @@ body {
 }
 
 .alert-warning {
-  background-color: #f4dccc;
-  border: none;
-  color: #9f3e01;
+  --bs-alert-bg: var(--cl-status-warning-bg);
+  --bs-alert-color: var(--cl-status-text);
+  --bs-alert-link-color: var(--cl-status-text);
+  --bs-alert-border-color: transparent;
 }
 .alert-warning .alert-link {
-  color: #6c2a01 !important;
   text-decoration: underline;
 }
 .alert-warning .alert-link:focus, .alert-warning .alert-link:hover {
@@ -193,12 +193,12 @@ body {
 }
 
 .alert-danger {
-  background-color: #f5ced5;
-  border: none;
-  color: #b20926;
+  --bs-alert-bg: var(--cl-status-danger-bg);
+  --bs-alert-color: var(--cl-status-text);
+  --bs-alert-link-color: var(--cl-status-text);
+  --bs-alert-border-color: transparent;
 }
 .alert-danger .alert-link {
-  color: #81071c !important;
   text-decoration: underline;
 }
 .alert-danger .alert-link:focus, .alert-danger .alert-link:hover {
