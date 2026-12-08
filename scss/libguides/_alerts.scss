@@ -1,11 +1,9 @@
-@use "../common/colors" as *;
-
-@mixin alert-colors($base-color, $text-color: $base-color) {
-  background-color: mix(white, $base-color, 80%);
-  border: none;
-  color: $text-color;
+@mixin alert-colors($type) {
+  --bs-alert-bg: var(--cl-status-#{$type}-bg);
+  --bs-alert-color: var(--cl-status-text);
+  --bs-alert-link-color: var(--cl-status-text);
+  --bs-alert-border-color: transparent;
   .alert-link {
-    color: darken($text-color, 10%) !important;
     text-decoration: underline;
     &:focus,
     &:hover {
@@ -14,16 +12,16 @@
   }
 }
 .alert-success {
-  @include alert-colors($sherpa);
+  @include alert-colors(success);
 }
 .alert-info {
-  @include alert-colors($tarawera);
+  @include alert-colors(info);
 }
 .alert-warning {
-  @include alert-colors($burnt, $burnt-alert);
+  @include alert-colors(warning);
 }
 .alert-danger {
-  @include alert-colors($monza, $monza-alert);
+  @include alert-colors(danger);
 }
 .alert {
   margin-block-end: 10px;
