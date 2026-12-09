@@ -15,6 +15,29 @@ saves them to `dist/`. You upload or paste them into SpringShare by hand.
 See [ADR 0002](decisions/0002-build-test-files-on-every-branch-except-main.md)
 for why it works this way.
 
+## Test mode
+
+Turn it on:
+
+```
+https://library.caltech.edu/library/home?test=on
+```
+
+Use this exact URL. `www.library.caltech.edu/?test=on` redirects to
+`/library/home` and drops `?test=on`.
+
+Turn it off:
+
+```
+https://library.caltech.edu/library/home?test=off
+```
+
+- It stays on in that browser until you turn it off.
+- A red TESTING banner shows at the top of every page.
+- It loads the `-test` CSS and JS, plus the design system's `/dev/` tokens:
+  `https://media.library.caltech.edu/design-system/dev/tokens.css`.
+- It is LibGuides only for now. LibCal doesn't have test mode yet.
+
 ## Branches
 
 - `main` holds what is live, or ready to go live.
