@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/0fac914 */
+/* see https://github.com/caltechlibrary/libguine/commit/0a9f794 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -111,16 +111,16 @@ a:not(.btn, .collapsible-toggle, .accordion-toggle) {
 
 /* Libanswer button styles for BS5 */
 button[name=emailuser] {
-  background-color: #19747d;
-  border-color: #19747d;
+  background-color: #197c71;
+  border-color: #197c71;
 }
 button[name=emailuser]:hover, button[name=emailuser]:focus {
-  background-color: #114d53;
-  border-color: #114d53;
+  background-color: #10524a;
+  border-color: #10524a;
 }
 button[name=emailuser]:active {
-  background-color: #0c393d;
-  border-color: #0c393d;
+  background-color: #0c3c37;
+  border-color: #0c3c37;
 }
 
 .s-srch-params {
@@ -139,7 +139,7 @@ button[name=emailuser]:active {
 
 /* common/_footer.scss */
 #footer-wrapper {
-  background-color: #062e47;
+  background-color: #003b4c;
   border-radius: 0 30% 0 0/5%;
   margin-block-start: 90px;
 }
@@ -294,16 +294,16 @@ button[name=emailuser]:active {
 }
 
 button[name=emailuser] {
-  background-color: #19747d;
-  border-color: #19747d;
+  background-color: #197c71;
+  border-color: #197c71;
 }
 button[name=emailuser]:hover, button[name=emailuser]:focus {
-  background-color: #114d53;
-  border-color: #114d53;
+  background-color: #10524a;
+  border-color: #10524a;
 }
 button[name=emailuser]:active {
-  background-color: #0c393d;
-  border-color: #0c393d;
+  background-color: #0c3c37;
+  border-color: #0c3c37;
 }
 
 caption.s-lc-w-sr-only {

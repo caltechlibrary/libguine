@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/071c99e */
+/* see https://github.com/caltechlibrary/libguine/commit/0a9f794 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -371,10 +371,10 @@ body {
 }
 
 #abt:focus, #abt:hover, .show > #abt, .show > #abt:focus, .show > #abt:hover {
-  background-color: #062e47;
+  background-color: #003b4c;
 }
 #abt + .dropdown-menu a:focus, #abt + .dropdown-menu a:hover {
-  outline-color: #062e47;
+  outline-color: #003b4c;
 }
 
 #sbr:focus, #sbr:hover, .show > #sbr, .show > #sbr:focus, .show > #sbr:hover {
@@ -557,7 +557,7 @@ button.dropdown-toggle::after {
 
 /* common/_footer.scss */
 #footer-wrapper {
-  background-color: #062e47;
+  background-color: #003b4c;
   border-radius: 0 30% 0 0/5%;
   margin-block-start: 90px;
 }
@@ -702,7 +702,7 @@ button.dropdown-toggle::after {
 
 /* libguides/_footer.scss */
 #footer-wrapper {
-  background-color: #062e47;
+  background-color: #003b4c;
   border-radius: 0 30% 0 0/5%;
   margin-block-start: 90px;
 }
@@ -962,13 +962,13 @@ nav#c3-sidenav a:hover {
 }
 
 .c3-abt.c3-content .c3-page-title {
-  color: #062e47;
+  color: #003b4c;
 }
 .c3-abt #c3-sidenav {
-  background-color: #062e47;
+  background-color: #003b4c;
 }
 .c3-abt #c3-sidenav li.active > a {
-  background-color: #19747d;
+  background-color: #197c71;
 }
 
 .c3-sbr.c3-content .c3-page-title {
@@ -988,7 +988,7 @@ nav#c3-sidenav a:hover {
   background-color: #644b78;
 }
 .c3-pwl #c3-sidenav li.active > a {
-  background-color: #4d7b2f;
+  background-color: #527939;
 }
 
 .c3-ptt.c3-content .c3-page-title {
@@ -1155,23 +1155,23 @@ nav#c3-sidenav a:hover {
 }
 
 .c3-abt.c3-landing .c3-page-title {
-  background: linear-gradient(to right, #062e47 80%, #19747d);
+  background: linear-gradient(to right, #003b4c 80%, #197c71);
 }
 .c3-abt .c3-quicklinks a:active, .c3-abt .c3-quicklinks a:focus {
-  outline-color: #19747d;
+  outline-color: #197c71;
 }
 .c3-abt .c3-quicklinks a::after {
-  color: #19747d;
+  color: #197c71;
 }
 .c3-abt .c3-quicklinks h2 {
-  color: #062e47;
-  border-block-end-color: #19747d;
+  color: #003b4c;
+  border-block-end-color: #197c71;
 }
 .c3-abt .gradient-wrapper {
-  background: linear-gradient(#062e47 40%, #fff);
+  background: linear-gradient(#003b4c 40%, #fff);
 }
 .c3-abt .gradient-wrapper h3 a {
-  color: #062e47;
+  color: #003b4c;
 }
 
 .c3-sbr.c3-landing .c3-page-title {
@@ -1195,17 +1195,17 @@ nav#c3-sidenav a:hover {
 }
 
 .c3-pwl.c3-landing .c3-page-title {
-  background: linear-gradient(to right, #644b78 80%, #4d7b2f);
+  background: linear-gradient(to right, #644b78 80%, #527939);
 }
 .c3-pwl .c3-quicklinks a:active, .c3-pwl .c3-quicklinks a:focus {
-  outline-color: #4d7b2f;
+  outline-color: #527939;
 }
 .c3-pwl .c3-quicklinks a::after {
-  color: #4d7b2f;
+  color: #527939;
 }
 .c3-pwl .c3-quicklinks h2 {
   color: #644b78;
-  border-block-end-color: #4d7b2f;
+  border-block-end-color: #527939;
 }
 .c3-pwl .gradient-wrapper {
   background: linear-gradient(#644b78 40%, #fff);
@@ -1638,7 +1638,7 @@ a.post-title:visited:hover,
 /* View Book button */
 .book-view-btn {
   display: inline-block;
-  background-color: #19747d;
+  background-color: #197c71;
   color: white !important;
   padding: 10px 20px;
   border-radius: 4px;
@@ -1742,7 +1742,7 @@ a.post-title:visited:hover,
   flex-shrink: 0;
   width: 80px;
   height: 80px;
-  background-color: #19747d;
+  background-color: #197c71;
   border-radius: 5px;
   display: flex;
   flex-direction: column;
@@ -1931,7 +1931,7 @@ a.post-title:visited:hover,
 }
 
 #s-lg-box-28870775 .popular-searches a {
-  background-color: #19747d;
+  background-color: #197c71;
   color: #fff;
   display: inline;
   padding: 0.3em 0.6em;
@@ -1943,11 +1943,11 @@ a.post-title:visited:hover,
   text-decoration: none;
 }
 #s-lg-box-28870775 .popular-searches a:active, #s-lg-box-28870775 .popular-searches a:focus, #s-lg-box-28870775 .popular-searches a:hover {
-  outline: #19747d solid medium;
+  outline: #197c71 solid medium;
 }
 
 #home-bg.cl-bg {
-  background: url(https://libapps.s3.amazonaws.com/customers/64/images/pool.jpg) no-repeat bottom left/cover #062e47;
+  background: url(https://libapps.s3.amazonaws.com/customers/64/images/pool.jpg) no-repeat bottom left/cover #003b4c;
 }
 
 #tpl-l-home #home-bg-2 {
@@ -2003,7 +2003,7 @@ a.post-title:visited:hover,
 }
 
 #s-lg-box-wrapper-33811847 {
-  background-color: #062e47;
+  background-color: #003b4c;
   text-align: center;
 }
 
@@ -2049,14 +2049,14 @@ a.post-title:visited:hover,
 }
 
 .t-l-home .c3-quicklinks a:active, .t-l-home .c3-quicklinks a:focus {
-  outline-color: #19747d;
+  outline-color: #197c71;
 }
 .t-l-home .c3-quicklinks a::after {
-  color: #19747d;
+  color: #197c71;
 }
 .t-l-home .c3-quicklinks h2 {
-  color: #062e47;
-  border-block-end-color: #19747d;
+  color: #003b4c;
+  border-block-end-color: #197c71;
 }
 
 #tpl-l-home .equalheights figcaption {
@@ -2111,7 +2111,7 @@ a.post-title:visited:hover,
 #s-lg-box-28870935 h2,
 #s-lg-box-28870775 h2,
 #s-lg-box-28870812 h2 {
-  color: #062e47;
+  color: #003b4c;
 }
 
 #s-lg-box-28870608,
@@ -2134,10 +2134,10 @@ a.post-title:visited:hover,
 }
 
 .c3-feeds-row h2 {
-  color: #062e47;
+  color: #003b4c;
 }
 .c3-feeds-row .s-lib-box a {
-  color: #062e47;
+  color: #003b4c;
   text-decoration: underline;
 }
 
@@ -2174,7 +2174,7 @@ a.post-title:visited:hover,
   text-align: right;
 }
 #s-la-widget-16585 .s-la-faq-listing-meta .label {
-  background-color: #19747d;
+  background-color: #197c71;
   color: #fff;
   font-size: small;
   padding: 5px;
@@ -2537,12 +2537,12 @@ a.post-title:visited:hover,
 }
 
 #s-lg-srch-form .btn-secondary {
-  background-color: #062e47;
-  border-color: #062e47;
+  background-color: #003b4c;
+  border-color: #003b4c;
   color: #fff;
 }
 #s-lg-srch-form .btn-secondary:hover {
-  background-color: #041c2b;
+  background-color: #00232e;
 }
 
 #search-alert {
@@ -2562,7 +2562,7 @@ a.post-title:visited:hover,
 }
 
 #s-lg-srch-content mark, #s-lg-srch-content .mark {
-  background-color: #d1e3e5;
+  background-color: #d1e5e3;
   padding-block: 0;
 }
 #s-lg-srch-content .s-srch-result {
@@ -2592,7 +2592,7 @@ a.post-title:visited:hover,
 
 .pagination > li > a,
 .pagination > li > span {
-  color: #062e47;
+  color: #003b4c;
 }
 
 .pagination > .active > a,
@@ -2601,8 +2601,8 @@ a.post-title:visited:hover,
 .pagination > .active > span:hover,
 .pagination > .active > a:focus,
 .pagination > .active > span:focus {
-  background-color: #062e47;
-  border-color: #062e47;
+  background-color: #003b4c;
+  border-color: #003b4c;
 }
 
 #s-lg-page-prevnext .pagination {

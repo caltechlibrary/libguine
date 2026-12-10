@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/0fac914 */
+/* see https://github.com/caltechlibrary/libguine/commit/0a9f794 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -171,7 +171,7 @@ a.btn.btn-success.btn-sm.margin-top-med {
 
 /* common/_footer.scss */
 #footer-wrapper {
-  background-color: #062e47;
+  background-color: #003b4c;
   border-radius: 0 30% 0 0/5%;
   margin-block-start: 90px;
 }
@@ -320,7 +320,7 @@ a.btn.btn-success.btn-sm.margin-top-med {
   padding-inline-start: 0;
 }
 .breadcrumb > .active {
-  color: #19747d;
+  color: #197c71;
 }
 
 caption.s-lc-w-sr-only {
