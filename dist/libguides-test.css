@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/0a9f794 */
+/* see https://github.com/caltechlibrary/libguine/commit/10d491e */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -399,10 +399,10 @@ body {
 }
 
 #asc:focus, #asc:hover, .show > #asc, .show > #asc:focus, .show > #asc:hover {
-  background-color: #c75000;
+  background-color: #bd4b00;
 }
 #asc + .dropdown-menu a:focus, #asc + .dropdown-menu a:hover {
-  outline-color: #c75000;
+  outline-color: #bd4b00;
 }
 
 .c3-asc .navbar-nav .dropdown-menu {
@@ -1002,10 +1002,10 @@ nav#c3-sidenav a:hover {
 }
 
 .c3-asc.c3-content .c3-page-title {
-  color: #c75000;
+  color: #bd4b00;
 }
 .c3-asc #c3-sidenav {
-  background-color: #c75000;
+  background-color: #bd4b00;
 }
 .c3-asc #c3-sidenav li.active > a {
   background-color: #617572;
@@ -1235,7 +1235,7 @@ nav#c3-sidenav a:hover {
 }
 
 .c3-asc.c3-landing .c3-page-title {
-  background: linear-gradient(to right, #c75000 80%, #617572);
+  background: linear-gradient(to right, #bd4b00 80%, #617572);
 }
 .c3-asc .c3-quicklinks a:active, .c3-asc .c3-quicklinks a:focus {
   outline-color: #617572;
@@ -1244,14 +1244,14 @@ nav#c3-sidenav a:hover {
   color: #617572;
 }
 .c3-asc .c3-quicklinks h2 {
-  color: #c75000;
+  color: #bd4b00;
   border-block-end-color: #617572;
 }
 .c3-asc .gradient-wrapper {
-  background: linear-gradient(#c75000 40%, #fff);
+  background: linear-gradient(#bd4b00 40%, #fff);
 }
 .c3-asc .gradient-wrapper h3 a {
-  color: #c75000;
+  color: #bd4b00;
 }
 
 #s-lg-box-wrapper-34001558 .s-lib-box-content, #s-lg-box-wrapper-33965925 .s-lib-box-content,
@@ -1405,7 +1405,7 @@ figure.staff img {
 
 a.post-title:visited:hover,
 #sidebar_recent_posts a:visited:hover {
-  color: #c75000;
+  color: #bd4b00;
 }
 
 /* Library Home Blog Widget — SpringShare version */
@@ -2195,7 +2195,7 @@ a.post-title:visited:hover,
 }
 
 #home-bg.ca-bg {
-  background: url(https://libapps.s3.amazonaws.com/customers/64/images/shelves.jpg) no-repeat bottom left/cover #c75000;
+  background: url(https://libapps.s3.amazonaws.com/customers/64/images/shelves.jpg) no-repeat bottom left/cover #bd4b00;
   padding-block-end: 90px;
 }
 
@@ -2383,7 +2383,7 @@ a.post-title:visited:hover,
   color: #657b77;
 }
 #s-lg-box-28843130 h2 {
-  color: #c75000;
+  color: #bd4b00;
   border-block-end-color: #657b77;
 }
 
@@ -2480,13 +2480,13 @@ a.post-title:visited:hover,
   float: none !important;
 }
 .digital-exhibits-thumbnails .nav-pills > li.active > a, .digital-exhibits-thumbnails .nav-pills > li.active > a:hover, .digital-exhibits-thumbnails .nav-pills > li.active > a:focus {
-  background-color: #c75000;
+  background-color: #bd4b00;
 }
 .digital-exhibits-thumbnails .nav-pills > li:not(.active) > a:hover, .digital-exhibits-thumbnails .nav-pills > li:not(.active) > a:focus {
   background-color: transparent;
 }
 .digital-exhibits-thumbnails .nav-pills > li:not(.active) > a:focus-visible {
-  outline: #c75000 solid medium;
+  outline: #bd4b00 solid medium;
 }
 
 .exhibit-thumbnails {
@@ -2547,7 +2547,7 @@ a.post-title:visited:hover,
 
 #search-alert {
   background-color: #fff;
-  border: #c75000 solid thin;
+  border: #bd4b00 solid thin;
   color: #333;
 }
 #search-alert.alert {
