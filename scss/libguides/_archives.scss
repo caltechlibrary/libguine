@@ -1,7 +1,8 @@
+@use "../common/colors" as *;
 @use "home";
 @use "../common/placeholders" as *;
 
-$archives-primary-color: #c75000;
+$archives-primary-color: $burnt;
 $archives-secondary-color: #657b77;
 
 #home-bg.ca-bg {
