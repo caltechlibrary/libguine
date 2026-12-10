@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/b848cf2 */
+/* see https://github.com/caltechlibrary/libguine/commit/071c99e */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -154,12 +154,12 @@ body {
 }
 
 .alert-success {
-  --bs-alert-bg: var(--cl-status-success-bg);
-  --bs-alert-color: var(--cl-status-text);
-  --bs-alert-link-color: var(--cl-status-text);
-  --bs-alert-border-color: transparent;
+  background-color: var(--cl-status-success-bg);
+  border: none;
+  color: var(--cl-status-text);
 }
 .alert-success .alert-link {
+  color: var(--cl-status-text) !important;
   text-decoration: underline;
 }
 .alert-success .alert-link:focus, .alert-success .alert-link:hover {
@@ -167,12 +167,12 @@ body {
 }
 
 .alert-info {
-  --bs-alert-bg: var(--cl-status-info-bg);
-  --bs-alert-color: var(--cl-status-text);
-  --bs-alert-link-color: var(--cl-status-text);
-  --bs-alert-border-color: transparent;
+  background-color: var(--cl-status-info-bg);
+  border: none;
+  color: var(--cl-status-text);
 }
 .alert-info .alert-link {
+  color: var(--cl-status-text) !important;
   text-decoration: underline;
 }
 .alert-info .alert-link:focus, .alert-info .alert-link:hover {
@@ -180,12 +180,12 @@ body {
 }
 
 .alert-warning {
-  --bs-alert-bg: var(--cl-status-warning-bg);
-  --bs-alert-color: var(--cl-status-text);
-  --bs-alert-link-color: var(--cl-status-text);
-  --bs-alert-border-color: transparent;
+  background-color: var(--cl-status-warning-bg);
+  border: none;
+  color: var(--cl-status-text);
 }
 .alert-warning .alert-link {
+  color: var(--cl-status-text) !important;
   text-decoration: underline;
 }
 .alert-warning .alert-link:focus, .alert-warning .alert-link:hover {
@@ -193,12 +193,12 @@ body {
 }
 
 .alert-danger {
-  --bs-alert-bg: var(--cl-status-danger-bg);
-  --bs-alert-color: var(--cl-status-text);
-  --bs-alert-link-color: var(--cl-status-text);
-  --bs-alert-border-color: transparent;
+  background-color: var(--cl-status-danger-bg);
+  border: none;
+  color: var(--cl-status-text);
 }
 .alert-danger .alert-link {
+  color: var(--cl-status-text) !important;
   text-decoration: underline;
 }
 .alert-danger .alert-link:focus, .alert-danger .alert-link:hover {
