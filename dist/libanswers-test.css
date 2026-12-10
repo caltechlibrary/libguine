@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/10d491e */
+/* see https://github.com/caltechlibrary/libguine/commit/10c48f8 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -30,19 +30,19 @@ h1, .s-lib-header h1, .h1, h2, .h2, h3, .h3 {
 }
 
 a {
-  --bs-link-color: #bd4b00;
-  --bs-link-hover-color: #bd4b00;
+  --bs-link-color: var(--cl-link);
+  --bs-link-hover-color: var(--cl-link);
 }
 
 a:not(.btn) {
-  color: #bd4b00;
+  color: var(--cl-link);
   text-decoration: underline;
 }
 a:not(.btn):visited {
-  color: #bd4b00;
+  color: var(--cl-link);
 }
 a:not(.btn):active, a:not(.btn):focus, a:not(.btn):hover {
-  color: #bd4b00;
+  color: var(--cl-link);
   text-decoration: underline 0.1em;
 }
 a:not(.btn):focus:not(:focus-visible) {
@@ -50,6 +50,7 @@ a:not(.btn):focus:not(:focus-visible) {
 }
 
 body {
+  color: var(--cl-text);
   font-family: "Hind", sans-serif;
 }
 
