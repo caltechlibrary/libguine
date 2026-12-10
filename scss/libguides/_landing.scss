@@ -1,3 +1,4 @@
+@use "../common/colors" as *;
 @use "../common/placeholders" as *;
 
 .c3-landing {
@@ -72,8 +73,8 @@
     }
   }
 }
-@include section-landing("abt", #062e47, #19747d);
-@include section-landing("sbr", #005851, #7b5f5d);
-@include section-landing("pwl", #644b78, #4d7b2f);
-@include section-landing("ptt", #a02276, #727479);
-@include section-landing("asc", #c75000, #617572);
+@include section-landing("abt", $tarawera, $jungle);
+@include section-landing("sbr", $sherpa, $bazaar);
+@include section-landing("pwl", $mulled, $chelsea);
+@include section-landing("ptt", $hibiscus, $jumbo);
+@include section-landing("asc", $burnt, $granny);

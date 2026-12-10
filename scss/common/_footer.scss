@@ -1,7 +1,8 @@
+@use "colors" as *;
 /* common/_footer.scss */
 
 #footer-wrapper {
-  background-color: #062e47;
+  background-color: $tarawera;
   border-radius: 0 30% 0 0 / 5%;
   margin-block-start: 90px;
   @media (min-width: 768px) {

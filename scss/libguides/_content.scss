@@ -1,3 +1,4 @@
+@use "../common/colors" as *;
 // NOTE: archives has customizations
 #c3-sidenav {
   background-color: #333;
@@ -61,11 +62,11 @@ nav#c3-sidenav a {
     }
   }
 }
-@include section-content("abt", #062e47, #19747d);
-@include section-content("sbr", #005851, #7b5f5d);
-@include section-content("pwl", #644b78, #4d7b2f);
-@include section-content("ptt", #a02276, #727479);
-@include section-content("asc", #c75000, #617572);
+@include section-content("abt", $tarawera, $jungle);
+@include section-content("sbr", $sherpa, $bazaar);
+@include section-content("pwl", $mulled, $chelsea);
+@include section-content("ptt", $hibiscus, $jumbo);
+@include section-content("asc", $burnt, $granny);
 
 // link lists converted to nav landmarks inside CMS content boxes
 .s-lib-box-content nav a,

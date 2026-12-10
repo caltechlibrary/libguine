@@ -1,8 +1,9 @@
+@use "../common/colors" as *;
 @use "home";
 @use "../common/placeholders" as *;
 
-$home-primary-color: #062e47;
-$home-secondary-color: #19747d;
+$home-primary-color: $tarawera;
+$home-secondary-color: $jungle;
 
 %library-link-label {
   background-color: $home-secondary-color;
@@ -75,7 +76,7 @@ $home-secondary-color: #19747d;
   padding: 28px 25px 12px 28px;
 }
 #s-lg-box-wrapper-33811847 {
-  background-color: #062e47;
+  background-color: $tarawera;
   text-align: center;
 }
 .tlw .hours-today {

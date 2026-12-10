@@ -1,3 +1,4 @@
+@use "../common/colors" as *;
 @use "../common/base";
 // reset H2 size
 // js to change post H2 to H1 on individual posts
@@ -348,7 +349,7 @@ a.post-title:visited:hover,
 /* View Book button */
 .book-view-btn {
     display: inline-block;
-    background-color: #19747d;
+    background-color: $jungle;
     color: white !important;
     padding: 10px 20px;
     border-radius: 4px;
@@ -455,7 +456,7 @@ a.post-title:visited:hover,
     flex-shrink: 0;
     width: 80px;
     height: 80px;
-    background-color: #19747d;
+    background-color: $jungle;
     border-radius: 5px;
     display: flex;
     flex-direction: column;

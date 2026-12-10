@@ -1,3 +1,4 @@
+@use "../common/colors" as *;
 @use "sass:color";
 
 @mixin caret-after {
@@ -58,11 +59,11 @@
     }
   }
 }
-@include navbar-section("abt", #062e47);
-@include navbar-section("sbr", #005851);
-@include navbar-section("pwl", #644b78);
-@include navbar-section("ptt", #a02276);
-@include navbar-section("asc", #c75000);
+@include navbar-section("abt", $tarawera);
+@include navbar-section("sbr", $sherpa);
+@include navbar-section("pwl", $mulled);
+@include navbar-section("ptt", $hibiscus);
+@include navbar-section("asc", $burnt);
 
 .navbar-nav {
   // archives navbar does not have a megamenu and needs small adjustments
