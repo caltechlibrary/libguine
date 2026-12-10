@@ -13,7 +13,7 @@
     text-align: right;
   }
   a {
-    color: #333;
+    color: var(--cl-text);
     display: inline-block;
     line-height: 1;
     padding-block: 0.33em;

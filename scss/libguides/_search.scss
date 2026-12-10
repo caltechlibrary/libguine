@@ -13,7 +13,7 @@
 #search-alert { // element created in libguides.js
   background-color: #fff;
   border: $burnt solid thin;
-  color: #333;
+  color: var(--cl-text);
   &.alert { // specificity needed to override #s-lib-public-main .alert
     margin-block-end: 30px;
   }

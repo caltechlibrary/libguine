@@ -53,28 +53,28 @@
   content: "\f002";
   font-family: "FontAwesome";
   margin-right: 8px;
-  color: #333;
+  color: var(--cl-text);
 }
 
 #sidebar #sidebar_recent_posts h2::before {
   content: "\f10d";
   font-family: "FontAwesome";
   margin-right: 8px;
-  color: #333;
+  color: var(--cl-text);
 }
 
 #sidebar .sidebar-archive h2::before {
   content: "\f07b";
   font-family: "FontAwesome";
   margin-right: 8px;
-  color: #333;
+  color: var(--cl-text);
 }
 
 #sidebar .sidebar-section-container:has(.subjects-link) h2::before {
   content: "\f02c";
   font-family: "FontAwesome";
   margin-right: 8px;
-  color: #333;
+  color: var(--cl-text);
 }
 
 #sidebar .search-icon-container {
@@ -314,13 +314,13 @@ a.post-title:visited:hover,
 .book-title {
     font-size: 1.3rem;
     font-weight: bold;
-    color: #333;
+    color: var(--cl-text);
     line-height: 1.3;
 }
 
 /* Book author styling */
 .book-author {
-    color: #333;
+    color: var(--cl-text);
     font-size: 1rem;
 }
 
@@ -421,13 +421,13 @@ a.post-title:visited:hover,
 .book-grid-title {
     font-weight: bold;
     font-size: 0.95rem;
-    color: #333;
+    color: var(--cl-text);
     margin-bottom: 5px;
     line-height: 1.3;
 }
 
 .book-grid-title a {
-    color: #bd4b00;
+    color: var(--cl-link);
     text-decoration: none;
     font-weight: bold;
 }
@@ -485,12 +485,12 @@ a.post-title:visited:hover,
 .event-title {
     font-size: 1.4rem;
     font-weight: bold;
-    color: #333;
+    color: var(--cl-text);
     margin-bottom: 8px;
 }
 
 .event-meta {
-    color: #333;
+    color: var(--cl-text);
     font-size: 0.95rem;
     margin-bottom: 12px;
     line-height: 1.6;
@@ -512,13 +512,13 @@ a.post-title:visited:hover,
 }
 
 .event-link {
-    color: #bd4b00 !important;
+    color: var(--cl-link) !important;
     text-decoration: none;
     font-weight: bold;
 }
 
 .event-link:hover {
-    color: #bd4b00;
+    color: var(--cl-link);
 }
 
 /* LINKS */
@@ -530,7 +530,7 @@ a.post-title:visited:hover,
 .link-section-title {
     font-size: 1.3rem;
     font-weight: bold;
-    color: #333;
+    color: var(--cl-text);
     margin-bottom: 15px;
     padding-bottom: 10px;
     border-bottom: 2px solid #e0e0e0;
@@ -562,7 +562,7 @@ a.post-title:visited:hover,
 }
 
 .link-title a {
-    color: #bd4b00;
+    color: var(--cl-link);
     text-decoration: none;
 }
 

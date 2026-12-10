@@ -90,20 +90,20 @@
     }
   }
   .dropdown-divider + .dropdown-header {
-    color: #333;
+    color: var(--cl-text);
     font-weight: normal;
     margin-inline-start: 1rem;
   }
   .dropdown-menu {
     a {
-      color: #333;
+      color: var(--cl-text);
       display: inline-block; // NOTE: affects block spacing
       line-height: 1.5; // explicit: blog template inherits a smaller value without this
       margin-inline-start: 1rem;
       padding: 0.25rem;
       text-decoration: none; // explicit: blog template doesn't strip BS5 reboot underline
       &:visited {
-        color: #333;
+        color: var(--cl-text);
       }
       &:focus,
       &:hover {
@@ -179,7 +179,7 @@ button.dropdown-toggle::after {
 
 .navbar-nav .nav-link,
 .navbar-nav .nav-link:visited {
-  color: #333;
+  color: var(--cl-text);
   text-decoration: none;
 }
 
@@ -194,7 +194,7 @@ button.dropdown-toggle::after {
 }
 
 .navbar-nav .dropdown-header:not(:has(a)) {
-  color: #333;
+  color: var(--cl-text);
   display: inline-block;
   margin-inline-start: 1rem;
   padding: 0.25rem;
@@ -203,7 +203,7 @@ button.dropdown-toggle::after {
 // fix nav link colors (BS5: override semi-transparent default; applies to all pages incl. blog)
 .navbar-nav {
   --bs-nav-link-hover-color: #fff;
-  --bs-nav-link-color: #333;
+  --bs-nav-link-color: var(--cl-text);
 }
 
 .navbar-nav .show > .nav-link,

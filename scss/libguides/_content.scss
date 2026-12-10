@@ -38,7 +38,7 @@
   }
   // override white text in case javascript fails to run
   .dropdown-menu a {
-    color: #333;
+    color: var(--cl-text);
   }
 }
 nav#c3-sidenav a {

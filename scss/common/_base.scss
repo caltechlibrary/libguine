@@ -12,19 +12,19 @@ h6, .h6 { font-size: 10px; }
 h1, .s-lib-header h1, .h1, h2, .h2, h3, .h3 { margin-block-end: 16px; }
 
 a {
-  --bs-link-color: #bd4b00;
-  --bs-link-hover-color: #bd4b00;
+  --bs-link-color: var(--cl-link);
+  --bs-link-hover-color: var(--cl-link);
 }
 a:not(.btn) {
-  color: #bd4b00;
+  color: var(--cl-link);
   text-decoration: underline;
   &:visited {
-    color: #bd4b00;
+    color: var(--cl-link);
   }
   &:active,
   &:focus,
   &:hover {
-    color: #bd4b00;
+    color: var(--cl-link);
     text-decoration: underline 0.1em;
   }
   &:focus:not(:focus-visible) {
@@ -32,7 +32,10 @@ a:not(.btn) {
   }
 }
 
-body { font-family: "Hind", sans-serif }
+body {
+  color: var(--cl-text);
+  font-family: "Hind", sans-serif;
+}
 
 /* overrides springshare's external link icon style */
 

@@ -1,4 +1,4 @@
-$text-color: #333;
+$text-color: var(--cl-text);
 $branding-link-color: $text-color;
 
 #logo {
@@ -12,7 +12,7 @@ $branding-link-color: $text-color;
     }
   }
   path {
-    fill: #333;
+    fill: var(--cl-text);
   }
   .caltech-logotype {
     fill: #ff6c0c;
@@ -122,12 +122,12 @@ $branding-link-color: $text-color;
 .branding .input-group .btn-secondary {
   background-color: #ccc !important;
   border-color: #ced4da !important;
-  color: #333 !important;
+  color: var(--cl-text) !important;
   border-radius: 0;
   &:hover,
   &:focus {
     background-color: #d3d9df;
     border-color: #ced4da;
-    color: #333;
+    color: var(--cl-text);
   }
 }
