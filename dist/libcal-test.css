@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/45676bf */
+/* see https://github.com/caltechlibrary/libguine/commit/8738d06 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -49,7 +49,7 @@ a:not(.btn):focus:not(:focus-visible) {
   outline: none;
 }
 
-body {
+html body {
   color: var(--cl-text);
   font-family: var(--cl-font-family);
 }
