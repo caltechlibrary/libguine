@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/10c48f8 */
+/* see https://github.com/caltechlibrary/libguine/commit/45676bf */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -51,7 +51,7 @@ a:not(.btn):focus:not(:focus-visible) {
 
 body {
   color: var(--cl-text);
-  font-family: "Hind", sans-serif;
+  font-family: var(--cl-font-family);
 }
 
 /* overrides springshare's external link icon style */
@@ -1928,7 +1928,7 @@ a.post-title:visited:hover,
 
 #home-bg h2 {
   color: #fff !important;
-  font-family: "Hind", sans-serif !important;
+  font-family: var(--cl-font-family) !important;
 }
 
 #s-lg-box-28870775 .popular-searches a {
@@ -2627,7 +2627,7 @@ p.libsearch-disclaimer {
 
 libwizard-question p, libwizard-question label {
   font-size: 1rem;
-  font-family: "Hind", sans-serif;
+  font-family: var(--cl-font-family);
   line-height: 1.5;
   color: #000;
 }

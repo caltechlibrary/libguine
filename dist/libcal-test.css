@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/10c48f8 */
+/* see https://github.com/caltechlibrary/libguine/commit/45676bf */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -51,7 +51,7 @@ a:not(.btn):focus:not(:focus-visible) {
 
 body {
   color: var(--cl-text);
-  font-family: "Hind", sans-serif;
+  font-family: var(--cl-font-family);
 }
 
 /* overrides springshare's external link icon style */
