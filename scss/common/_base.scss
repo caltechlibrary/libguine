@@ -37,6 +37,14 @@ html body {
   font-family: var(--cl-font-family);
 }
 
+h1, h2, h3, h4, h5, h6,
+#s-lg-guide-header-info h1,
+.s-lib-header h1,
+.public-collapsible-box h2.accordion-header > button,
+h2.s-lib-box-title button {
+  font-family: var(--cl-font-family);
+}
+
 /* overrides springshare's external link icon style */
 
 .fa-external-link {
