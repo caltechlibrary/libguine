@@ -34,7 +34,7 @@ a:not(.btn) {
 
 body {
   color: var(--cl-text);
-  font-family: "Hind", sans-serif;
+  font-family: var(--cl-font-family);
 }
 
 /* overrides springshare's external link icon style */

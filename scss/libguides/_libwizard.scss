@@ -7,7 +7,7 @@
 
 libwizard-question p, libwizard-question label {
     font-size: 1rem; // Aligns with site-wide base font size (16px)
-    font-family: "Hind", sans-serif; // Matches global body font
+    font-family: var(--cl-font-family);
     line-height: 1.5;
     color:#000;
   

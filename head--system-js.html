@@ -13,6 +13,11 @@
     console.log("‼️ TEST MODE");
     document.documentElement.classList.add("c3-test");
     document.write('<link rel="stylesheet" id="design-system-tokens" href="https://media.library.caltech.edu/design-system/dev/tokens.css">');
+    document.write('<link rel="stylesheet" id="design-system-fonts" href="https://media.library.caltech.edu/design-system/dev/fonts.css">');
+  } else {
+    document.write('<link rel="preconnect" href="https://fonts.googleapis.com">');
+    document.write('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>');
+    document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&display=swap">');
   }
   document.write('<link rel="stylesheet" id="libguides-css" href="//libapps.s3.amazonaws.com/sites/64/include/libguides' + suffix + '.css">');
   document.write('<script id="libguides-js" src="//libapps.s3.amazonaws.com/sites/64/include/libguides' + suffix + '.js"><\/script>');
