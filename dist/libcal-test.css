@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/c7c52c1 */
+/* see https://github.com/caltechlibrary/libguine/commit/60f2b9a */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -62,6 +62,10 @@ h2.s-lib-box-title button {
   font-family: var(--cl-font-family);
 }
 
+h1, h2, h3, h4, h5, h6 {
+  color: var(--cl-text);
+}
+
 /* overrides springshare's external link icon style */
 .fa-external-link {
   font-size: 12px !important;
@@ -70,7 +74,7 @@ h2.s-lib-box-title button {
 
 /* overriding a-z badges */
 .s-lg-az-result-badge-popular {
-  background-color: #3f4254;
+  background-color: var(--cl-bg-dark);
   color: #ffffff;
   padding: 2px;
   border-radius: 4px;
@@ -120,12 +124,12 @@ html, body {
 }
 
 .s-lc-c-l {
-  background-color: #F0F0F0 !important;
+  background-color: var(--cl-bg-subtle) !important;
 }
 
 .datepicker table tr td.disabled,
 .datepicker table tr td.new {
-  color: #6B6B6B !important;
+  color: var(--cl-text-muted) !important;
 }
 
 a#s-lc-public-skiplink {

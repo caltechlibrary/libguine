@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/c7c52c1 */
+/* see https://github.com/caltechlibrary/libguine/commit/60f2b9a */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -62,6 +62,10 @@ h2.s-lib-box-title button {
   font-family: var(--cl-font-family);
 }
 
+h1, .s-lib-header h1, h2, h3, h4, h5, h6 {
+  color: var(--cl-text);
+}
+
 /* overrides springshare's external link icon style */
 .fa-external-link {
   font-size: 12px !important;
@@ -70,7 +74,7 @@ h2.s-lib-box-title button {
 
 /* overriding a-z badges */
 .s-lg-az-result-badge-popular {
-  background-color: #3f4254;
+  background-color: var(--cl-bg-dark);
   color: #ffffff;
   padding: 2px;
   border-radius: 4px;
@@ -159,7 +163,7 @@ body {
 }
 
 .s-lg-no-val, .s-lg-text-greyout, .s-lib-greyout {
-  color: #555 !important;
+  color: var(--cl-text-muted) !important;
 }
 
 .alert-success {
@@ -316,7 +320,7 @@ body {
 
 .branding .dropdown-toggle:hover,
 .branding .dropdown-toggle:focus {
-  background-color: #ccc;
+  background-color: var(--cl-border);
   border-color: transparent;
   color: #000;
 }
@@ -330,19 +334,19 @@ body {
 }
 
 .branding .input-group .form-control {
-  border: 1px solid #ced4da !important;
+  border: 1px solid var(--cl-border-input) !important;
   flex: 1;
 }
 
 .branding .input-group .btn-secondary {
-  background-color: #ccc !important;
-  border-color: #ced4da !important;
+  background-color: var(--cl-border) !important;
+  border-color: var(--cl-border-input) !important;
   color: var(--cl-text) !important;
   border-radius: 0;
 }
 .branding .input-group .btn-secondary:hover, .branding .input-group .btn-secondary:focus {
-  background-color: #d3d9df;
-  border-color: #ced4da;
+  background-color: var(--cl-bg-subtle);
+  border-color: var(--cl-border-input);
   color: var(--cl-text);
 }
 
@@ -924,7 +928,7 @@ summary > * {
 }
 
 #c3-sidenav {
-  background-color: #333;
+  background-color: var(--cl-bg-dark);
   padding: 15px;
 }
 #c3-sidenav a {
@@ -934,7 +938,7 @@ summary > * {
   padding-block: 0.5em;
 }
 #c3-sidenav li.active > a {
-  background-color: #666;
+  background-color: #727479;
   display: block;
   margin-inline: -30px;
   padding-inline: 30px;
@@ -1055,7 +1059,7 @@ nav#c3-sidenav a:hover {
 }
 
 .c3-cards-wrapper {
-  background-color: #333;
+  background-color: var(--cl-bg-dark);
   padding-block-end: 90px;
   padding-block-start: 15px;
 }
@@ -1131,7 +1135,7 @@ nav#c3-sidenav a:hover {
   color: #fff;
 }
 .c3-landing .c3-page-title {
-  background-color: #333;
+  background-color: var(--cl-bg-dark);
   background-size: contain;
   color: #fff;
   text-align: center;
@@ -1401,7 +1405,7 @@ figure.staff img {
 
 .blog-public-custom-divider {
   background-image: none;
-  background-color: #e0e2e8;
+  background-color: var(--cl-border);
 }
 
 .blog-post .post-title {
@@ -1446,7 +1450,7 @@ a.post-title:visited:hover,
   flex: 1 1 calc(50% - 1rem);
   min-width: 280px;
   background-color: #fff;
-  border: 3px solid #849895;
+  border: 3px solid #617572;
   padding: 1.5rem;
   overflow: hidden;
 }
@@ -1505,7 +1509,7 @@ a.post-title:visited:hover,
   flex: 1 1 calc(50% - 1rem);
   min-width: 280px;
   background-color: #fff;
-  border: 3px solid #849895;
+  border: 3px solid #617572;
   padding: 1.5rem;
   overflow: hidden;
 }
@@ -1560,14 +1564,14 @@ a.post-title:visited:hover,
 .book-item {
   padding: 20px !important;
   margin-bottom: 25px !important;
-  border-bottom: 1px solid #e0e0e0 !important;
+  border-bottom: 1px solid var(--cl-border) !important;
   background-color: #ffffff !important;
   clear: both !important; /* Ensures floated images don't cause layout issues */
 }
 
 /* Alternating background colors for better readability */
 .book-item-odd {
-  background-color: #f9f9f9 !important;
+  background-color: var(--cl-bg-subtle) !important;
 }
 
 .book-item-even {
@@ -1624,7 +1628,7 @@ a.post-title:visited:hover,
 
 /* Book description styling */
 .book-description {
-  color: #555;
+  color: var(--cl-text-muted);
   font-size: 0.95rem;
   line-height: 1.6;
   margin-top: 4px;
@@ -1639,7 +1643,7 @@ a.post-title:visited:hover,
 
 /* Book details (ISBN, Call Number) */
 .book-details {
-  color: #555;
+  color: var(--cl-text-muted);
   font-size: 0.95rem;
   line-height: 1.6;
 }
@@ -1732,7 +1736,7 @@ a.post-title:visited:hover,
 /* Book author in grid */
 .book-grid-author {
   font-size: 0.85rem;
-  color: #555;
+  color: var(--cl-text-muted);
   margin-bottom: 8px;
 }
 
@@ -1743,7 +1747,7 @@ a.post-title:visited:hover,
   padding: 20px;
   margin-bottom: 20px;
   background-color: #ffffff;
-  border: 1px solid #e0e0e0;
+  border: 1px solid var(--cl-border);
   border-radius: 5px;
 }
 
@@ -1796,14 +1800,14 @@ a.post-title:visited:hover,
 }
 
 .event-meta strong {
-  color: #555;
+  color: var(--cl-text-muted);
   margin-right: 5px;
 }
 
 .event-description {
   line-height: 1.6;
   margin-bottom: 15px;
-  color: #555;
+  color: var(--cl-text-muted);
 }
 
 .event-link {
@@ -1827,20 +1831,20 @@ a.post-title:visited:hover,
   color: var(--cl-text);
   margin-bottom: 15px;
   padding-bottom: 10px;
-  border-bottom: 2px solid #e0e0e0;
+  border-bottom: 2px solid var(--cl-border);
 }
 
 .link-item {
   padding: 15px;
   margin-bottom: 12px;
-  border: 1px solid #e0e0e0;
+  border: 1px solid var(--cl-border);
   border-radius: 5px;
   background-color: #ffffff;
   transition: all 0.3s;
 }
 
 .link-item:hover {
-  border-color: #ccc;
+  border-color: var(--cl-border);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
@@ -1865,7 +1869,7 @@ a.post-title:visited:hover,
 }
 
 .link-description {
-  color: #555;
+  color: var(--cl-text-muted);
   line-height: 1.5;
 }
 
@@ -1969,8 +1973,8 @@ a.post-title:visited:hover,
   }
 }
 .tlw #s-lg-box-28753963 .btn-secondary {
-  background: #987776;
-  border-color: #987776;
+  background: #7b5f5d;
+  border-color: #7b5f5d;
 }
 
 #s-lg-box-wrapper-33997298 {
@@ -2256,7 +2260,7 @@ a.post-title:visited:hover,
 }
 #s-lg-widget-1653629897969 > ul > li {
   background-color: #fff;
-  border: 3px solid #657b77;
+  border: 3px solid #617572;
   margin-block: 30px;
   padding: 1rem;
 }
@@ -2321,21 +2325,21 @@ a.post-title:visited:hover,
   text-align: center;
   margin-top: 1em;
   padding-top: 0.5em;
-  border-top: 1px solid #e0e0e0;
+  border-top: 1px solid var(--cl-border);
 }
 
 #s-lg-content-67209512 {
   text-align: right;
 }
 #s-lg-content-67209512 a:active, #s-lg-content-67209512 a:focus {
-  outline-color: #657b77;
+  outline-color: #617572;
 }
 #s-lg-content-67209512 a::after {
-  color: #657b77;
+  color: #617572;
 }
 
 #s-lg-box-wrapper-33915545 {
-  background-color: #657b77;
+  background-color: #617572;
   text-align: center;
 }
 
@@ -2379,21 +2383,21 @@ a.post-title:visited:hover,
 }
 
 #s-lg-box-wrapper-33915559 {
-  background-color: #657b77;
+  background-color: #617572;
 }
 
 #s-lg-box-28843130 {
   margin-block: 30px;
 }
 #s-lg-box-28843130 a:active, #s-lg-box-28843130 a:focus {
-  outline-color: #657b77;
+  outline-color: #617572;
 }
 #s-lg-box-28843130 a::after {
-  color: #657b77;
+  color: #617572;
 }
 #s-lg-box-28843130 h2 {
   color: #bd4b00;
-  border-block-end-color: #657b77;
+  border-block-end-color: #617572;
 }
 
 #s-lg-box-28843134 {
@@ -2619,7 +2623,7 @@ a.post-title:visited:hover,
 }
 
 .form-control {
-  --bs-border-color: #767676;
+  --bs-border-color: var(--cl-border-input);
 }
 
 p.libsearch-disclaimer {
