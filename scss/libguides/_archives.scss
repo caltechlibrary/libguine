@@ -3,7 +3,7 @@
 @use "../common/placeholders" as *;
 
 $archives-primary-color: $burnt;
-$archives-secondary-color: #657b77;
+$archives-secondary-color: $granny;
 
 #home-bg.ca-bg {
   background: url(https://libapps.s3.amazonaws.com/customers/64/images/shelves.jpg) no-repeat bottom left/cover $archives-primary-color;
@@ -126,7 +126,7 @@ $archives-secondary-color: #657b77;
         text-align: center;
         margin-top: 1em;
         padding-top: 0.5em;
-        border-top: 1px solid #e0e0e0;
+        border-top: 1px solid var(--cl-border);
       }
     }
   }

@@ -3,7 +3,7 @@
 }
 
 .c3-cards-wrapper {
-  background-color: #333;
+  background-color: var(--cl-bg-dark);
   padding-block-end: 90px;
   padding-block-start: 15px;
   @media (min-width: 768px) { // TODO $screen-sm-min

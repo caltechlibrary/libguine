@@ -15,12 +15,12 @@ html, body {
 }
 
 .s-lc-c-l {
-    background-color: #F0F0F0 !important;
+    background-color: var(--cl-bg-subtle) !important;
 }
 
 .datepicker table tr td.disabled, 
 .datepicker table tr td.new {
-    color: #6B6B6B !important;
+    color: var(--cl-text-muted) !important;
 }
 
 a#s-lc-public-skiplink {

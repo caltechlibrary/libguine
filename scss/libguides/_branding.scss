@@ -101,7 +101,7 @@ $branding-link-color: $text-color;
 }
 .branding .dropdown-toggle:hover,
 .branding .dropdown-toggle:focus {
-  background-color: #ccc;
+  background-color: var(--cl-border);
   border-color: transparent;
   color: #000;
 }
@@ -116,18 +116,18 @@ $branding-link-color: $text-color;
 }
 
 .branding .input-group .form-control {
-  border: 1px solid #ced4da !important;
+  border: 1px solid var(--cl-border-input) !important;
   flex: 1;
 }
 .branding .input-group .btn-secondary {
-  background-color: #ccc !important;
-  border-color: #ced4da !important;
+  background-color: var(--cl-border) !important;
+  border-color: var(--cl-border-input) !important;
   color: var(--cl-text) !important;
   border-radius: 0;
   &:hover,
   &:focus {
-    background-color: #d3d9df;
-    border-color: #ced4da;
+    background-color: var(--cl-bg-subtle);
+    border-color: var(--cl-border-input);
     color: var(--cl-text);
   }
 }

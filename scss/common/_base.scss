@@ -45,6 +45,10 @@ h2.s-lib-box-title button {
   font-family: var(--cl-font-family);
 }
 
+h1, h2, h3, h4, h5, h6 {
+  color: var(--cl-text);
+}
+
 /* overrides springshare's external link icon style */
 
 .fa-external-link {
@@ -55,7 +59,7 @@ h2.s-lib-box-title button {
 /* overriding a-z badges */
 
 .s-lg-az-result-badge-popular {
-    background-color: #3f4254;
+    background-color: var(--cl-bg-dark);
     color: #ffffff;
     padding: 2px;
     border-radius: 4px;

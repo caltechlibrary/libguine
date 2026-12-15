@@ -78,7 +78,7 @@
 }
 
 .form-control {
-  --bs-border-color: #767676;
+  --bs-border-color: var(--cl-border-input);
 }
 
 // libserach box disclaimer on homepage

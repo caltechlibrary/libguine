@@ -95,7 +95,7 @@
 
 .blog-public-custom-divider {
   background-image: none;
-  background-color: #e0e2e8;
+  background-color: var(--cl-border);
 }
 
 .blog-post .post-title {
@@ -141,7 +141,7 @@ a.post-title:visited:hover,
   flex: 1 1 calc(50% - 1rem);
   min-width: 280px;
   background-color: #fff;
-  border: 3px solid #849895;
+  border: 3px solid $granny;
   padding: 1.5rem;
   overflow: hidden;
 }
@@ -203,7 +203,7 @@ a.post-title:visited:hover,
   flex: 1 1 calc(50% - 1rem);
   min-width: 280px;
   background-color: #fff;
-  border: 3px solid #849895;
+  border: 3px solid $granny;
   padding: 1.5rem;
   overflow: hidden;
 }
@@ -262,14 +262,14 @@ a.post-title:visited:hover,
 .book-item {
     padding: 20px !important;
     margin-bottom: 25px !important;
-    border-bottom: 1px solid #e0e0e0 !important;
+    border-bottom: 1px solid var(--cl-border) !important;
     background-color: #ffffff !important;
     clear: both !important; /* Ensures floated images don't cause layout issues */
 }
 
 /* Alternating background colors for better readability */
 .book-item-odd {
-    background-color: #f9f9f9 !important;
+    background-color: var(--cl-bg-subtle) !important;
 }
 
 .book-item-even {
@@ -326,7 +326,7 @@ a.post-title:visited:hover,
 
 /* Book description styling */
 .book-description {
-    color: #555;
+    color: var(--cl-text-muted);
     font-size: 0.95rem;
     line-height: 1.6;
     margin-top: 4px;
@@ -341,7 +341,7 @@ a.post-title:visited:hover,
 
 /* Book details (ISBN, Call Number) */
 .book-details {
-    color: #555;
+    color: var(--cl-text-muted);
     font-size: 0.95rem;
     line-height: 1.6;
 }
@@ -435,7 +435,7 @@ a.post-title:visited:hover,
 /* Book author in grid */
 .book-grid-author {
     font-size: 0.85rem;
-    color: #555;
+    color: var(--cl-text-muted);
     margin-bottom: 8px;
 }
 
@@ -448,7 +448,7 @@ a.post-title:visited:hover,
     padding: 20px;
     margin-bottom: 20px;
     background-color: #ffffff;
-    border: 1px solid #e0e0e0;
+    border: 1px solid var(--cl-border);
     border-radius: 5px;
 }
 
@@ -501,14 +501,14 @@ a.post-title:visited:hover,
 }
 
 .event-meta strong {
-    color: #555;
+    color: var(--cl-text-muted);
     margin-right: 5px;
 }
 
 .event-description {
     line-height: 1.6;
     margin-bottom: 15px;
-    color: #555;
+    color: var(--cl-text-muted);
 }
 
 .event-link {
@@ -533,20 +533,20 @@ a.post-title:visited:hover,
     color: var(--cl-text);
     margin-bottom: 15px;
     padding-bottom: 10px;
-    border-bottom: 2px solid #e0e0e0;
+    border-bottom: 2px solid var(--cl-border);
 }
 
 .link-item {
     padding: 15px;
     margin-bottom: 12px;
-    border: 1px solid #e0e0e0;
+    border: 1px solid var(--cl-border);
     border-radius: 5px;
     background-color: #ffffff;
     transition: all 0.3s;
 }
 
 .link-item:hover {
-    border-color: #ccc;
+    border-color: var(--cl-border);
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
@@ -571,6 +571,6 @@ a.post-title:visited:hover,
 }
 
 .link-description {
-    color: #555;
+    color: var(--cl-text-muted);
     line-height: 1.5;
 }

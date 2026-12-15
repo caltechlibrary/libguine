@@ -1,7 +1,7 @@
 @use "../common/colors" as *;
 // NOTE: archives has customizations
 #c3-sidenav {
-  background-color: #333;
+  background-color: var(--cl-bg-dark);
   padding: 15px; // TODO $grid-gutter-width
   a {
     color: #fff;
@@ -11,7 +11,7 @@
   }
   // javascript is helping to get the active classes situated
   li.active > a {
-    background-color: #666;
+    background-color: $jumbo;
     display: block;
     margin-inline: -30px;
     padding-inline: 30px;
