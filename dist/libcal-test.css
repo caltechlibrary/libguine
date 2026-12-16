@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/a66afaf */
+/* see https://github.com/caltechlibrary/libguine/commit/471ed4e */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -54,7 +54,7 @@ html body {
   font-family: var(--cl-font-family);
 }
 
-html :is(h1, h2, h3, h4, h5, h6),
+html h1, html h2, html h3, html h4, html h5, html h6,
 #s-lg-guide-header-info h1,
 .s-lib-header h1,
 .public-collapsible-box h2.accordion-header > button,
@@ -62,7 +62,7 @@ h2.s-lib-box-title button {
   font-family: var(--cl-font-family);
 }
 
-html :is(h1, h2, h3, h4, h5, h6) {
+html h1, html h2, html h3, html h4, html h5, html h6 {
   color: var(--cl-text);
 }
 
