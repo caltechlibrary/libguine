@@ -1,32 +1,53 @@
-/* see https://github.com/caltechlibrary/libguine/commit/471ed4e */
+/* see https://github.com/caltechlibrary/libguine/commit/1145089 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
-  font-size: 38px;
+  font-size: var(--cl-font-size-h1);
 }
 
 h2, .h2 {
-  font-size: 30px;
+  font-size: var(--cl-font-size-h2);
 }
 
 h3, .h3 {
-  font-size: 24px;
+  font-size: var(--cl-font-size-h3);
 }
 
 h4, .h4 {
-  font-size: 18px;
+  font-size: var(--cl-font-size-h4);
 }
 
 h5, .h5 {
-  font-size: 14px;
+  font-size: var(--cl-font-size-h5);
 }
 
 h6, .h6 {
-  font-size: 10px;
+  font-size: var(--cl-font-size-h6);
 }
 
 h1, .s-lib-header h1, .h1, h2, .h2, h3, .h3 {
-  margin-block-end: 16px;
+  margin-block-end: var(--cl-space-md);
+}
+
+h4, .h4, h5, .h5, h6, .h6 {
+  margin-block-end: var(--cl-space-sm);
+}
+
+h2, .h2 {
+  margin-block-start: var(--cl-space-lg);
+}
+
+h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+  margin-block-start: var(--cl-space-sm);
+}
+
+h2:first-child, h3:first-child, h4:first-child, h5:first-child, h6:first-child,
+h2.s-lib-box-title {
+  margin-block-start: 0;
+}
+
+small, .small {
+  font-size: var(--cl-font-size-small);
 }
 
 a {
@@ -64,6 +85,13 @@ h2.s-lib-box-title button {
 
 html h1, html .s-lib-header h1, .s-lib-header html h1, html h2, html h3, html h4, html h5, html h6 {
   color: var(--cl-text);
+}
+
+html h1, html h2, html h3, html h4, html h5, html h6,
+#s-lg-guide-header-info h1,
+.s-lib-header h1 {
+  font-weight: var(--cl-font-weight-heading);
+  line-height: var(--cl-line-height-heading);
 }
 
 /* overrides springshare's external link icon style */
@@ -154,7 +182,7 @@ body {
 }
 
 #s-lg-guide-name {
-  font-weight: 500;
+  font-weight: var(--cl-font-weight-heading);
 }
 
 /* LibGuide Footer */
@@ -431,7 +459,7 @@ body {
 }
 .navbar-nav .dropdown-header {
   padding: 0;
-  font-size: large;
+  font-size: var(--cl-font-size-large);
   font-weight: normal;
   text-transform: none;
 }
@@ -465,7 +493,7 @@ body {
 }
 .navbar-nav .dropdown-menu .clg-tooltip {
   cursor: help;
-  font-size: medium;
+  font-size: var(--cl-font-size-body);
   margin: 0;
   padding: 0;
 }
@@ -511,7 +539,7 @@ body {
 }
 
 #asc-home {
-  font-size: larger;
+  font-size: var(--cl-font-size-large);
   padding-block-end: 0;
 }
 #asc-home a {
@@ -659,7 +687,7 @@ button.dropdown-toggle::after {
 }
 #footer-wrapper footer .s-lc-w-head {
   display: flex;
-  font-size: large;
+  font-size: var(--cl-font-size-large);
   font-weight: normal;
   justify-content: space-between;
   text-align: unset;
@@ -810,7 +838,7 @@ button.dropdown-toggle::after {
 }
 #footer-wrapper footer .s-lc-w-head {
   display: flex;
-  font-size: large;
+  font-size: var(--cl-font-size-large);
   font-weight: normal;
   justify-content: space-between;
   text-align: unset;
@@ -890,7 +918,7 @@ button.dropdown-toggle::after {
 
 .idea-statement {
   font-style: normal;
-  font-size: 13px;
+  font-size: var(--cl-font-size-small);
   line-height: 1.55;
   color: rgba(255, 255, 255, 0.8);
   padding-bottom: 18px;
@@ -949,7 +977,7 @@ summary > * {
   margin: 0;
 }
 #c3-sidenav > ul > li:first-child {
-  font-size: large;
+  font-size: var(--cl-font-size-large);
 }
 #c3-sidenav > ul > li:first-child::before {
   color: #fff;
@@ -1106,7 +1134,7 @@ nav#c3-sidenav a:hover {
   text-align: center;
 }
 .digital-exhibits-thumbnails .categories ul, #s-lg-content-67209512 ul, #s-lg-box-28843130 ul, .t-l-home .c3-quicklinks ul, .c3-landing .c3-quicklinks ul {
-  font-size: larger;
+  font-size: var(--cl-font-size-large);
   list-style: none;
   margin-block-end: 0;
   padding-left: 0;
@@ -1141,7 +1169,7 @@ nav#c3-sidenav a:hover {
   text-align: center;
 }
 .c3-landing .c3-description {
-  font-size: larger;
+  font-size: var(--cl-font-size-large);
   margin-block: 30px;
 }
 .c3-landing .c3-quicklinks {
@@ -1351,7 +1379,7 @@ figure.staff img {
 /* Blog sidebar styles */
 #sidebar h2,
 .blog-public-custom-sidebar h2 {
-  font-size: 20px;
+  font-size: var(--cl-font-size-h4);
 }
 
 .blog-public-custom-sidebar .sidebar-section-container {
@@ -1413,7 +1441,7 @@ figure.staff img {
 }
 
 .posts-view-list h1.mb-5 {
-  font-weight: 500;
+  font-weight: var(--cl-font-weight-heading);
 }
 
 a.post-title:visited:hover,
@@ -1456,14 +1484,14 @@ a.post-title:visited:hover,
 }
 
 #s-lg-widget-1770820610259 > ul > li h3 {
-  font-size: 1.1rem;
+  font-size: var(--cl-font-size-large);
   font-weight: bold;
   margin: 0 0 0.25rem 0;
   line-height: 1.3;
 }
 
 #s-lg-widget-1770820610259 > ul > li .post-date {
-  font-size: 0.875rem;
+  font-size: var(--cl-font-size-small);
   margin-bottom: 1rem;
 }
 
@@ -1515,14 +1543,14 @@ a.post-title:visited:hover,
 }
 
 .cl-blog-widget > li h3 {
-  font-size: 1.1rem;
+  font-size: var(--cl-font-size-large);
   font-weight: bold;
   margin: 0 0 0.25rem 0;
   line-height: 1.3;
 }
 
 .cl-blog-widget > li .post-date {
-  font-size: 0.875rem;
+  font-size: var(--cl-font-size-small);
   margin-bottom: 1rem;
 }
 
@@ -1555,7 +1583,7 @@ a.post-title:visited:hover,
 }
 /* Individual Blog Post */
 .blog-single-post h1.post-title {
-  font-weight: 500 !important;
+  font-weight: var(--cl-font-weight-heading) !important;
 }
 
 /* Content Buddy Styling */
@@ -1614,7 +1642,7 @@ a.post-title:visited:hover,
 
 /* Book title styling */
 .book-title {
-  font-size: 1.3rem;
+  font-size: var(--cl-font-size-h4);
   font-weight: bold;
   color: var(--cl-text);
   line-height: 1.3;
@@ -1623,13 +1651,13 @@ a.post-title:visited:hover,
 /* Book author styling */
 .book-author {
   color: var(--cl-text);
-  font-size: 1rem;
+  font-size: var(--cl-font-size-body);
 }
 
 /* Book description styling */
 .book-description {
   color: var(--cl-text-muted);
-  font-size: 0.95rem;
+  font-size: var(--cl-font-size-small);
   line-height: 1.6;
   margin-top: 4px;
 }
@@ -1644,7 +1672,7 @@ a.post-title:visited:hover,
 /* Book details (ISBN, Call Number) */
 .book-details {
   color: var(--cl-text-muted);
-  font-size: 0.95rem;
+  font-size: var(--cl-font-size-small);
   line-height: 1.6;
 }
 
@@ -1657,7 +1685,7 @@ a.post-title:visited:hover,
   border-radius: 4px;
   text-decoration: none;
   font-weight: bold;
-  font-size: 0.95rem;
+  font-size: var(--cl-font-size-small);
   transition: background-color 0.3s;
   width: fit-content;
 }
@@ -1721,7 +1749,7 @@ a.post-title:visited:hover,
 /* Book title in grid */
 .book-grid-title {
   font-weight: bold;
-  font-size: 0.95rem;
+  font-size: var(--cl-font-size-small);
   color: var(--cl-text);
   margin-bottom: 5px;
   line-height: 1.3;
@@ -1735,7 +1763,7 @@ a.post-title:visited:hover,
 
 /* Book author in grid */
 .book-grid-author {
-  font-size: 0.85rem;
+  font-size: var(--cl-font-size-small);
   color: var(--cl-text-muted);
   margin-bottom: 8px;
 }
@@ -1765,13 +1793,13 @@ a.post-title:visited:hover,
 }
 
 .event-day {
-  font-size: 2rem;
+  font-size: var(--cl-font-size-h2);
   font-weight: bold;
   line-height: 1;
 }
 
 .event-month {
-  font-size: 0.9rem;
+  font-size: var(--cl-font-size-small);
   text-transform: uppercase;
   margin-top: 4px;
   letter-spacing: 1px;
@@ -1782,7 +1810,7 @@ a.post-title:visited:hover,
 }
 
 .event-title {
-  font-size: 1.4rem;
+  font-size: var(--cl-font-size-h4);
   font-weight: bold;
   color: var(--cl-text);
   margin-bottom: 8px;
@@ -1790,7 +1818,7 @@ a.post-title:visited:hover,
 
 .event-meta {
   color: var(--cl-text);
-  font-size: 0.95rem;
+  font-size: var(--cl-font-size-small);
   margin-bottom: 12px;
   line-height: 1.6;
 }
@@ -1826,7 +1854,7 @@ a.post-title:visited:hover,
 }
 
 .link-section-title {
-  font-size: 1.3rem;
+  font-size: var(--cl-font-size-h4);
   font-weight: bold;
   color: var(--cl-text);
   margin-bottom: 15px;
@@ -1849,7 +1877,7 @@ a.post-title:visited:hover,
 }
 
 .link-title {
-  font-size: 1.1rem;
+  font-size: var(--cl-font-size-large);
   font-weight: bold;
   margin-bottom: 10px;
 }
@@ -2048,7 +2076,7 @@ a.post-title:visited:hover,
   display: block;
 }
 .tlw .hours-today .s-lc-timetxt {
-  font-weight: 300;
+  font-weight: var(--cl-font-weight-normal);
 }
 
 #s-lg-content-67017935 a {
@@ -2081,7 +2109,7 @@ a.post-title:visited:hover,
   }
 }
 #tpl-l-home .equalheights h3 {
-  font-size: x-large;
+  font-size: var(--cl-font-size-h3);
   margin-block-start: 1rem;
 }
 @media (min-width: 1200px) {
@@ -2143,7 +2171,7 @@ a.post-title:visited:hover,
   margin-block-end: 1.5rem;
 }
 #s-lg-box-28870775 .popular-searches a {
-  font-size: medium;
+  font-size: var(--cl-font-size-body);
 }
 
 .c3-feeds-row h2 {
@@ -2189,7 +2217,7 @@ a.post-title:visited:hover,
 #s-la-widget-16585 .s-la-faq-listing-meta .label {
   background-color: #197c71;
   color: #fff;
-  font-size: small;
+  font-size: var(--cl-font-size-small);
   padding: 5px;
   border-radius: 0.25em;
 }
@@ -2218,7 +2246,7 @@ a.post-title:visited:hover,
 
 #home-bg .ca-description {
   color: #fff;
-  font-size: larger;
+  font-size: var(--cl-font-size-large);
   margin-block-start: 24px;
 }
 @media (min-width: 992px) {
@@ -2276,7 +2304,7 @@ a.post-title:visited:hover,
   margin: 0.5rem;
 }
 #s-lg-widget-1653629897969 > ul > li .text-secondary {
-  font-size: small;
+  font-size: var(--cl-font-size-small);
   margin: 0.1rem 0.5rem 1.5rem 0.5rem;
 }
 @media (min-width: 420px) {
@@ -2375,7 +2403,7 @@ a.post-title:visited:hover,
   display: block;
 }
 #tpl-a-home .hours-today .s-lc-timetxt {
-  font-weight: 300;
+  font-weight: var(--cl-font-weight-normal);
 }
 
 #s-lg-content-67091738 p {
@@ -2401,7 +2429,7 @@ a.post-title:visited:hover,
 }
 
 #s-lg-box-28843134 {
-  font-size: large;
+  font-size: var(--cl-font-size-large);
   line-height: 2;
 }
 @media (min-width: 768px) {
@@ -2444,7 +2472,7 @@ a.post-title:visited:hover,
   }
 }
 .digital-exhibits-thumbnails #c3-introduction-row > div:first-child {
-  font-size: larger;
+  font-size: var(--cl-font-size-large);
   margin-block-end: 15px;
 }
 @media screen and (min-width: 768px) {
@@ -2542,7 +2570,7 @@ a.post-title:visited:hover,
 }
 .exhibit-thumbnails figure figcaption {
   background: rgba(255, 255, 255, 0.8);
-  font-size: larger;
+  font-size: var(--cl-font-size-large);
   grid-column: 1/2;
   grid-row: 2/3;
   line-height: 1.25;
@@ -2582,13 +2610,13 @@ a.post-title:visited:hover,
   font-size: unset;
 }
 #s-lg-srch-content .s-srch-result-title {
-  font-size: large;
+  font-size: var(--cl-font-size-large);
 }
 #s-lg-srch-content .s-srch-result-meta > div:first-of-type {
   display: none;
 }
 #s-lg-srch-content .s-lg-facet-div-title {
-  font-size: large;
+  font-size: var(--cl-font-size-large);
 }
 #s-lg-srch-content .s-lg-facet-div-content {
   line-height: 1.25;
@@ -2628,7 +2656,7 @@ a.post-title:visited:hover,
 
 p.libsearch-disclaimer {
   margin-top: 22px;
-  font-size: 13px;
+  font-size: var(--cl-font-size-small);
   line-height: 1.5;
   font-weight: 400;
   max-width: 90%;
@@ -2638,7 +2666,7 @@ p.libsearch-disclaimer {
 }
 
 libwizard-question p, libwizard-question label {
-  font-size: 1rem;
+  font-size: var(--cl-font-size-body);
   font-family: var(--cl-font-family);
   line-height: 1.5;
   color: #000;
