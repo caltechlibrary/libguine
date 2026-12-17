@@ -1,27 +1,27 @@
-/* see https://github.com/caltechlibrary/libguine/commit/1145089 */
+/* see https://github.com/caltechlibrary/libguine/commit/3f6e6e5 */
 
 /* common/_base.scss */
-h1, .s-lib-header h1, .h1 {
+html h1, html .s-lib-header h1, html #s-lg-guide-header-info h1, .h1 {
   font-size: var(--cl-font-size-h1);
 }
 
-h2, .h2 {
+html h2, .h2 {
   font-size: var(--cl-font-size-h2);
 }
 
-h3, .h3 {
+html h3, .h3 {
   font-size: var(--cl-font-size-h3);
 }
 
-h4, .h4 {
+html h4, .h4 {
   font-size: var(--cl-font-size-h4);
 }
 
-h5, .h5 {
+html h5, .h5 {
   font-size: var(--cl-font-size-h5);
 }
 
-h6, .h6 {
+html h6, .h6 {
   font-size: var(--cl-font-size-h6);
 }
 
