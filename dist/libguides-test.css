@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/3f6e6e5 */
+/* see https://github.com/caltechlibrary/libguine/commit/3532776 */
 
 /* common/_base.scss */
 html h1, .s-lib-header html h1, html .s-lib-header h1, html #s-lg-guide-header-info h1, .h1 {
@@ -1485,7 +1485,7 @@ a.post-title:visited:hover,
 
 #s-lg-widget-1770820610259 > ul > li h3 {
   font-size: var(--cl-font-size-large);
-  font-weight: bold;
+  font-weight: var(--cl-font-weight-heading);
   margin: 0 0 0.25rem 0;
   line-height: 1.3;
 }
@@ -1544,7 +1544,7 @@ a.post-title:visited:hover,
 
 .cl-blog-widget > li h3 {
   font-size: var(--cl-font-size-large);
-  font-weight: bold;
+  font-weight: var(--cl-font-weight-heading);
   margin: 0 0 0.25rem 0;
   line-height: 1.3;
 }
