@@ -35,7 +35,7 @@
     font-size: unset;
   }
   .s-srch-result-title {
-    font-size: large;
+    font-size: var(--cl-font-size-large);
   }
   .s-srch-result-meta {
     & > div:first-of-type {
@@ -43,7 +43,7 @@
     }
   }
   .s-lg-facet-div-title {
-    font-size: large;
+    font-size: var(--cl-font-size-large);
   }
   .s-lg-facet-div-content {
     line-height: 1.25;
@@ -85,7 +85,7 @@
 
 p.libsearch-disclaimer {
     margin-top: 22px;
-    font-size: 13px;
+    font-size: var(--cl-font-size-small);
     line-height: 1.5;
     font-weight: 400;
     max-width: 90%;

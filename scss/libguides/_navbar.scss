@@ -81,7 +81,7 @@
   }
   .dropdown-header {
     padding: 0;
-    font-size: large;
+    font-size: var(--cl-font-size-large);
     font-weight: normal;
     text-transform: none;
     > a:not(.clg-tooltip) {
@@ -113,7 +113,7 @@
     }
     .clg-tooltip {
       cursor: help;
-      font-size: medium;
+      font-size: var(--cl-font-size-body);
       margin: 0;
       padding: 0;
     }
@@ -156,7 +156,7 @@
 }
 
 #asc-home {
-  font-size: larger;
+  font-size: var(--cl-font-size-large);
   padding-block-end: 0;
   a {
     display: block;

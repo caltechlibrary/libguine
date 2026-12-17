@@ -15,7 +15,7 @@ $archives-secondary-color: $granny;
 
 #home-bg .ca-description {
   color: #fff;
-  font-size: larger;
+  font-size: var(--cl-font-size-large);
   margin-block-start: 24px;
   @media (min-width: 992px) {
     margin-block: 64px 96px;
@@ -72,7 +72,7 @@ $archives-secondary-color: $granny;
         margin: 0.5rem;
       }
       .text-secondary {
-        font-size: small;
+        font-size: var(--cl-font-size-small);
         margin: 0.1rem 0.5rem 1.5rem 0.5rem;
       }
       // see libguides.js for class logic
@@ -183,7 +183,7 @@ $archives-secondary-color: $granny;
     display: block;
   }
   .s-lc-timetxt {
-    font-weight: 300;
+    font-weight: var(--cl-font-weight-normal);
   }
 }
 // View All Hours Link
@@ -217,7 +217,7 @@ $archives-secondary-color: $granny;
 
 // Connect Links
 #s-lg-box-28843134 {
-  font-size: large;
+  font-size: var(--cl-font-size-large);
   line-height: 2;
   @media (min-width: 768px) {
     & {

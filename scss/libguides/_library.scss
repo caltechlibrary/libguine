@@ -108,7 +108,7 @@ $home-secondary-color: $jungle;
     display: block;
   }
   .s-lc-timetxt {
-    font-weight: 300;
+    font-weight: var(--cl-font-weight-normal);
   }
 }
 // View All Hours Link
@@ -153,7 +153,7 @@ $home-secondary-color: $jungle;
       }
     }
     h3 {
-      font-size: x-large;
+      font-size: var(--cl-font-size-h3);
       margin-block-start: 1rem;
     }
     .s-lg-col-boxes {
@@ -219,7 +219,7 @@ $home-secondary-color: $jungle;
     }
     a {
       @extend %library-link-label;
-      font-size: medium;
+      font-size: var(--cl-font-size-body);
     }
   }
 }
@@ -275,7 +275,7 @@ $home-secondary-color: $jungle;
     .label {
       background-color: $home-secondary-color;
       color: #fff;
-      font-size: small;
+      font-size: var(--cl-font-size-small);
       padding: 5px;
       border-radius: .25em;
       a {

@@ -6,7 +6,7 @@
 // ============================================================================
 
 libwizard-question p, libwizard-question label {
-    font-size: 1rem; // Aligns with site-wide base font size (16px)
+    font-size: var(--cl-font-size-body);
     font-family: var(--cl-font-family);
     line-height: 1.5;
     color:#000;

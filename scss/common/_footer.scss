@@ -92,7 +92,7 @@
     }
     .s-lc-w-head {
       display: flex;
-      font-size: large;
+      font-size: var(--cl-font-size-large);
       font-weight: normal;
       justify-content: space-between;
       text-align: unset;

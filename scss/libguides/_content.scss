@@ -22,7 +22,7 @@
     margin: 0;
   }
   & > ul > li:first-child {
-    font-size: large;
+    font-size: var(--cl-font-size-large);
     &::before {
       color: #fff;
       content: "▾";

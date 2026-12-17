@@ -2,14 +2,23 @@
 
 /* common/_base.scss */
 
-h1, .s-lib-header h1, .h1 { font-size: 38px; }
-h2, .h2 { font-size: 30px; }
-h3, .h3 { font-size: 24px; }
-h4, .h4 { font-size: 18px; }
-h5, .h5 { font-size: 14px; }
-h6, .h6 { font-size: 10px; }
+h1, .s-lib-header h1, .h1 { font-size: var(--cl-font-size-h1); }
+h2, .h2 { font-size: var(--cl-font-size-h2); }
+h3, .h3 { font-size: var(--cl-font-size-h3); }
+h4, .h4 { font-size: var(--cl-font-size-h4); }
+h5, .h5 { font-size: var(--cl-font-size-h5); }
+h6, .h6 { font-size: var(--cl-font-size-h6); }
 
-h1, .s-lib-header h1, .h1, h2, .h2, h3, .h3 { margin-block-end: 16px; }
+h1, .s-lib-header h1, .h1, h2, .h2, h3, .h3 { margin-block-end: var(--cl-space-md); }
+h4, .h4, h5, .h5, h6, .h6 { margin-block-end: var(--cl-space-sm); }
+h2, .h2 { margin-block-start: var(--cl-space-lg); }
+h3, .h3, h4, .h4, h5, .h5, h6, .h6 { margin-block-start: var(--cl-space-sm); }
+h2:first-child, h3:first-child, h4:first-child, h5:first-child, h6:first-child,
+h2.s-lib-box-title {
+  margin-block-start: 0;
+}
+
+small, .small { font-size: var(--cl-font-size-small); }
 
 a {
   --bs-link-color: var(--cl-link);
@@ -47,6 +56,13 @@ h2.s-lib-box-title button {
 
 html h1, html h2, html h3, html h4, html h5, html h6 {
   color: var(--cl-text);
+}
+
+html h1, html h2, html h3, html h4, html h5, html h6,
+#s-lg-guide-header-info h1,
+.s-lib-header h1 {
+  font-weight: var(--cl-font-weight-heading);
+  line-height: var(--cl-line-height-heading);
 }
 
 /* overrides springshare's external link icon style */

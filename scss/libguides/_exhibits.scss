@@ -18,7 +18,7 @@
   }
   & > div:first-child {
     // description
-    font-size: larger;
+    font-size: var(--cl-font-size-large);
     margin-block-end: 15px;
     @media screen and (min-width: 768px) {
       margin-block-end: 0;
@@ -126,7 +126,7 @@
     }
     figcaption {
       background: rgba(255, 255, 255, 0.8); // white with 80% opacity
-      font-size: larger;
+      font-size: var(--cl-font-size-large);
       grid-column: 1/2; // full one-column width
       grid-row: 2/3; // second row only
       line-height: 1.25;
