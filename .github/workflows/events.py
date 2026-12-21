@@ -68,7 +68,7 @@ def card(event):
     categories = event.get("category") or []
     category = categories[0] if categories else {}
     category_class = f' class="c3-category-{category["id"]}"' if category.get("id") else ""
-    category_name = html.escape(category.get("name", ""))
+    category_name = html.escape(category.get("name", "").strip())
     category_line = f'      <p class="c3-event-category">{category_name}</p>\n' if category_name else ""
     title = html.escape(event["title"])
     url = html.escape(event["url"]["public"])
