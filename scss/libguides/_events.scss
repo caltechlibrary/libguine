@@ -81,6 +81,18 @@
       inset-inline-end: 0;
     }
   }
+  .c3-category-90226 {
+    --c3-event-color: var(--mulled, #{$mulled});
+  }
+  .c3-category-90227 {
+    --c3-event-color: var(--jungle, #{$jungle});
+  }
+  .c3-category-90228 {
+    --c3-event-color: var(--chelsea, #{$chelsea});
+  }
+  .c3-category-90229 {
+    --c3-event-color: var(--hibiscus, #{$hibiscus});
+  }
   .c3-coming-up {
     display: grid;
     gap: var(--cl-space-md, 1rem);

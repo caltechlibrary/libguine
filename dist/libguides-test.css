@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/f6c1c49 */
+/* see https://github.com/caltechlibrary/libguine/commit/1ffbce2 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -1332,6 +1332,18 @@ nav#c3-sidenav a:hover {
     inset-block-start: 0.5rem;
     inset-inline-end: 0;
   }
+}
+.c3-events-coming-up .c3-category-90226 {
+  --c3-event-color: var(--mulled, #644b78);
+}
+.c3-events-coming-up .c3-category-90227 {
+  --c3-event-color: var(--jungle, #19747d);
+}
+.c3-events-coming-up .c3-category-90228 {
+  --c3-event-color: var(--chelsea, #4d7b2f);
+}
+.c3-events-coming-up .c3-category-90229 {
+  --c3-event-color: var(--hibiscus, #a02276);
 }
 .c3-events-coming-up .c3-coming-up {
   display: grid;
