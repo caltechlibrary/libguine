@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/d0e457a */
+/* see https://github.com/caltechlibrary/libguine/commit/9330e09 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -1255,16 +1255,16 @@ nav#c3-sidenav a:hover {
 }
 
 .c3-events #s-lg-col-31 {
-  --c3-category-color: var(--jungle, #19747d);
+  --c3-category-color: var(--mulled, #644b78);
 }
 .c3-events #s-lg-col-32 {
-  --c3-category-color: var(--chelsea, #4d7b2f);
+  --c3-category-color: var(--jungle, #19747d);
 }
 .c3-events #s-lg-col-34 {
-  --c3-category-color: var(--hibiscus, #a02276);
+  --c3-category-color: var(--chelsea, #4d7b2f);
 }
 .c3-events #s-lg-col-35 {
-  --c3-category-color: var(--mulled, #644b78);
+  --c3-category-color: var(--hibiscus, #a02276);
 }
 
 .c3-events-coming-up {
@@ -1357,6 +1357,10 @@ nav#c3-sidenav a:hover {
   content: "•";
   margin-inline-end: var(--cl-space-sm, 0.5rem);
 }
+.c3-events-categories p:has(> .c3-calendar-link) {
+  margin-block: auto 0;
+  margin-inline: 0;
+}
 .c3-events-categories .c3-calendar-link {
   align-items: center;
   background-color: var(--c3-category-color);
@@ -1367,6 +1371,10 @@ nav#c3-sidenav a:hover {
   margin-inline: calc(var(--cl-space-lg, 1.5rem) * -1);
   padding: var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
   text-decoration: none;
+}
+.c3-events-categories .c3-calendar-link::before {
+  content: "\f073";
+  font-family: FontAwesome;
 }
 .c3-events-categories .c3-calendar-link::after {
   content: "›";
