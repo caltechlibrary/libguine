@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/e7df456 */
+/* see https://github.com/caltechlibrary/libguine/commit/2976a2f */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -1252,6 +1252,129 @@ nav#c3-sidenav a:hover {
 }
 .c3-asc .gradient-wrapper h3 a {
   color: #c75000;
+}
+
+.c3-events #s-lg-col-31 {
+  --c3-category-color: var(--jungle, #19747d);
+}
+.c3-events #s-lg-col-32 {
+  --c3-category-color: var(--chelsea, #4d7b2f);
+}
+.c3-events #s-lg-col-34 {
+  --c3-category-color: var(--hibiscus, #a02276);
+}
+.c3-events #s-lg-col-35 {
+  --c3-category-color: var(--mulled, #644b78);
+}
+
+.c3-events-coming-up {
+  background-color: var(--tarawera, #062e47);
+  color: #fff;
+  padding-block: var(--cl-space-lg, 1.5rem);
+}
+.c3-events-coming-up .s-lib-box {
+  background-color: transparent;
+  border: 0;
+  box-shadow: none;
+  color: #fff;
+  margin-block-end: 0;
+}
+.c3-events-coming-up .s-lib-box-title,
+.c3-events-coming-up h2 {
+  background-color: transparent;
+  border: 0;
+  color: #fff;
+}
+.c3-events-coming-up a {
+  color: #fff;
+}
+
+.c3-events-categories {
+  padding-block: 1.5rem 3rem;
+}
+.c3-events-categories .row + .row {
+  margin-block-start: var(--cl-space-lg, 1.5rem);
+}
+.c3-events-categories .s-lg-col-boxes {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.c3-events-categories .s-lib-box-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.c3-events-categories .s-lib-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--cl-border, #c8c8c8);
+  border-block-start: 6px solid var(--c3-category-color);
+  border-radius: 0;
+  margin-block-end: var(--cl-space-lg, 1.5rem);
+}
+@media (min-width: 768px) {
+  .c3-events-categories .s-lib-box {
+    margin-block-end: 0;
+  }
+}
+.c3-events-categories .s-lib-box-title {
+  display: none;
+}
+.c3-events-categories .s-lib-box-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: var(--cl-space-lg, 1.5rem) var(--cl-space-lg, 1.5rem) 0;
+}
+.c3-events-categories h2 {
+  margin-block-start: 0;
+}
+.c3-events-categories h2 a {
+  color: var(--cl-link, #c75000);
+}
+.c3-events-categories h3 {
+  border-block-end: 1px solid var(--cl-border, #c8c8c8);
+  color: var(--cl-text-muted, #555);
+  font-size: var(--cl-font-size-small, 0.875rem);
+  letter-spacing: 0.05em;
+  margin-block: var(--cl-space-md, 1rem) 0;
+  padding-block-end: var(--cl-space-sm, 0.5rem);
+  text-transform: uppercase;
+}
+.c3-events-categories ul {
+  list-style: none;
+  margin-block-end: var(--cl-space-lg, 1.5rem);
+  padding-inline-start: 0;
+}
+.c3-events-categories li {
+  border-block-end: 1px solid var(--cl-border, #c8c8c8);
+  padding-block: var(--cl-space-sm, 0.5rem);
+}
+.c3-events-categories li::before {
+  color: var(--c3-category-color);
+  content: "•";
+  margin-inline-end: var(--cl-space-sm, 0.5rem);
+}
+.c3-events-categories .c3-calendar-link {
+  align-items: center;
+  background-color: var(--c3-category-color);
+  color: #fff;
+  display: flex;
+  gap: var(--cl-space-sm, 0.5rem);
+  margin-block-start: auto;
+  margin-inline: calc(var(--cl-space-lg, 1.5rem) * -1);
+  padding: var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
+  text-decoration: none;
+}
+.c3-events-categories .c3-calendar-link::after {
+  content: "›";
+  font-size: var(--cl-font-size-large, 1.125rem);
+  margin-inline-start: auto;
+}
+.c3-events-categories .c3-calendar-link:hover, .c3-events-categories .c3-calendar-link:focus-visible {
+  text-decoration: underline 0.1em;
 }
 
 #s-lg-box-wrapper-34001558 .s-lib-box-content, #s-lg-box-wrapper-33965925 .s-lib-box-content,
