@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/0fac914 */
+/* see https://github.com/caltechlibrary/libguine/commit/093f03c */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -2126,6 +2126,14 @@ a.post-title:visited:hover,
   }
 }
 
+@media (min-width: 768px) {
+  #tpl-l-home #home-bg-2 .c3-quicklinks h2 {
+    margin-block-start: 0;
+  }
+  #tpl-l-home #home-bg-2 .s-lg-row:has(.c3-quicklinks) {
+    align-items: center;
+  }
+}
 #s-lg-box-28870775 .popular-searches > li {
   margin-block-end: 1.5rem;
 }
