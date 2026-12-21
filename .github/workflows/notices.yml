@@ -8,6 +8,9 @@ on:
     # once a day otherwise
     - cron: '8 8 * * *'
   workflow_dispatch:
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: write  # write is required to commit changes
@@ -19,6 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       changes: ${{ steps.commit.outputs.changed }}
+      stale: ${{ steps.live.outputs.stale }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -57,13 +61,25 @@ jobs:
           then
             git ls-files --others --modified | xargs git add --all;
             git commit -m "update notices fragments";
+            git pull --rebase;
             git push;
             echo "changed=true" >> $GITHUB_OUTPUT;
           fi;
           git log -1;
+      - name: Check live fragments
+        id: live
+        run: |
+          echo "stale=false" >> $GITHUB_OUTPUT
+          for f in fragments/notices/*.html; do
+            if ! curl -fsS "https://software.library.caltech.edu/libguine/${f#fragments/}?t=$(date +%s)" | cmp -s - "$f"; then
+              echo "stale: $f"
+              echo "stale=true" >> $GITHUB_OUTPUT
+              break
+            fi
+          done
   deploy:
     needs: build
-    if: needs.build.outputs.changes == 'true'
+    if: needs.build.outputs.changes == 'true' || needs.build.outputs.stale == 'true'
     permissions:
       contents: read  # required by fragments.yml
       pages: write

@@ -1,0 +1,253 @@
+@use "../common/colors" as *;
+
+.c3-events {
+  #s-lg-col-31 {
+    --c3-category-color: var(--mulled, #{$mulled});
+  }
+  #s-lg-col-32 {
+    --c3-category-color: var(--jungle, #{$jungle});
+  }
+  #s-lg-col-34 {
+    --c3-category-color: var(--chelsea, #{$chelsea});
+  }
+  #s-lg-col-35 {
+    --c3-category-color: var(--hibiscus, #{$hibiscus});
+  }
+}
+
+.c3-events.c3-landing {
+  .c3-page-title {
+    background: none;
+    color: inherit;
+    text-align: start;
+    h1 {
+      color: var(--cl-text, #181c32);
+      display: block;
+      margin: 0 0 var(--cl-space-md, 1rem);
+      padding: 0;
+    }
+  }
+  #c3-introduction-row {
+    padding-block: 0;
+  }
+  .c3-description {
+    font-size: inherit;
+    margin-block: 0 var(--cl-space-lg, 1.5rem);
+  }
+}
+
+.c3-events-coming-up {
+  background-color: var(--tarawera, #{$tarawera});
+  color: #fff;
+  padding-block: var(--cl-space-lg, 1.5rem);
+  .s-lib-box {
+    background-color: transparent;
+    border: 0;
+    box-shadow: none;
+    color: #fff;
+    margin-block-end: 0;
+  }
+  .s-lib-box-title,
+  h2 {
+    background-color: transparent;
+    border: 0;
+    color: #fff;
+  }
+  a {
+    color: #fff;
+  }
+  .s-lib-box {
+    position: relative;
+  }
+  .c3-calendar-button {
+    border: 1px solid #fff;
+    display: inline-block;
+    margin-block-start: var(--cl-space-md, 1rem);
+    padding: var(--cl-space-sm, 0.5rem) var(--cl-space-md, 1rem);
+    text-decoration: none;
+    &::before {
+      content: "\f073";
+      font-family: FontAwesome;
+      margin-inline-end: var(--cl-space-sm, 0.5rem);
+    }
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline 0.1em;
+    }
+    @media (min-width: 768px) {
+      margin-block-start: 0;
+      position: absolute;
+      inset-block-start: 0.5rem;
+      inset-inline-end: 0;
+    }
+  }
+  .c3-category-90226 {
+    --c3-event-color: var(--mulled, #{$mulled});
+  }
+  .c3-category-90227 {
+    --c3-event-color: var(--jungle, #{$jungle});
+  }
+  .c3-category-90228 {
+    --c3-event-color: var(--chelsea, #{$chelsea});
+  }
+  .c3-category-90229 {
+    --c3-event-color: var(--hibiscus, #{$hibiscus});
+  }
+  .c3-coming-up {
+    display: grid;
+    gap: var(--cl-space-md, 1rem);
+    grid-template-columns: 1fr;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    @media (min-width: 768px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media (min-width: 992px) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+    li {
+      background-color: #fff;
+      border-block-start: 4px solid var(--c3-event-color, var(--caltech-orange, #ff6c0c));
+      color: var(--cl-text, #333);
+      display: flex;
+      gap: var(--cl-space-md, 1rem);
+      padding: var(--cl-space-md, 1rem);
+    }
+    p {
+      margin: 0;
+    }
+    a {
+      color: var(--cl-link, #{$burnt});
+      font-weight: var(--cl-font-weight-heading, 600);
+      line-height: var(--cl-line-height-heading, 1.2);
+    }
+  }
+  .c3-event-date {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    line-height: 1;
+    text-align: center;
+  }
+  .c3-event-month {
+    color: var(--cl-text-muted, #555);
+    font-size: var(--cl-font-size-small, 0.875rem);
+    text-transform: uppercase;
+  }
+  .c3-event-day {
+    font-size: var(--cl-font-size-h3, 1.5rem);
+    font-weight: var(--cl-font-weight-heading, 600);
+  }
+  .c3-event-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  .c3-event-category,
+  .c3-event-time {
+    color: var(--cl-text-muted, #555);
+    font-size: var(--cl-font-size-small, 0.875rem);
+  }
+  .c3-event-category {
+    font-weight: var(--cl-font-weight-heading, 600);
+  }
+  .c3-coming-up-empty {
+    margin: 0;
+  }
+}
+
+.c3-events-categories {
+  padding-block: 1.5rem 3rem;
+  .row + .row {
+    margin-block-start: var(--cl-space-lg, 1.5rem);
+  }
+  .s-lg-col-boxes {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  .s-lib-box-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .s-lib-box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--cl-border, #c8c8c8);
+    border-block-start: 6px solid var(--c3-category-color);
+    border-radius: 0;
+    margin-block-end: var(--cl-space-lg, 1.5rem);
+    @media (min-width: 768px) {
+      margin-block-end: 0;
+    }
+  }
+  .s-lib-box-title {
+    display: none;
+  }
+  .s-lib-box-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: var(--cl-space-lg, 1.5rem) var(--cl-space-lg, 1.5rem) 0;
+  }
+  h2 {
+    margin-block-start: 0;
+    a {
+      color: var(--cl-link, #{$burnt});
+    }
+  }
+  h3 {
+    border-block-end: 1px solid var(--cl-border, #c8c8c8);
+    color: var(--cl-text-muted, #555);
+    font-size: var(--cl-font-size-small, 0.875rem);
+    letter-spacing: 0.05em;
+    margin-block: var(--cl-space-md, 1rem) 0;
+    padding-block-end: var(--cl-space-sm, 0.5rem);
+    text-transform: uppercase;
+  }
+  ul {
+    list-style: none;
+    margin-block-end: var(--cl-space-lg, 1.5rem);
+    padding-inline-start: 0;
+  }
+  li {
+    border-block-end: 1px solid var(--cl-border, #c8c8c8);
+    padding-block: var(--cl-space-sm, 0.5rem);
+    &::before {
+      color: var(--c3-category-color);
+      content: "•";
+      margin-inline-end: var(--cl-space-sm, 0.5rem);
+    }
+  }
+  p:has(> .c3-calendar-link) {
+    margin-block: auto 0;
+    margin-inline: 0;
+  }
+  .c3-calendar-link {
+    align-items: center;
+    background-color: var(--c3-category-color);
+    color: #fff;
+    display: flex;
+    gap: var(--cl-space-sm, 0.5rem);
+    margin-block-start: auto;
+    margin-inline: calc(var(--cl-space-lg, 1.5rem) * -1);
+    padding: var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
+    text-decoration: none;
+    &::before {
+      content: "\f073";
+      font-family: FontAwesome;
+    }
+    &::after {
+      content: "›";
+      font-size: var(--cl-font-size-large, 1.125rem);
+      margin-inline-start: auto;
+    }
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline 0.1em;
+    }
+  }
+}
