@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/2bcb4e2 */
+/* see https://github.com/caltechlibrary/libguine/commit/0258666 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -1333,11 +1333,7 @@ nav#c3-sidenav a:hover {
     inset-inline-end: 0;
   }
 }
-.c3-events-coming-up [id^=api_upc_] h3,
-.c3-events-coming-up [id^=api_upc_] br {
-  display: none;
-}
-.c3-events-coming-up [id^=api_upc_] ul {
+.c3-events-coming-up .c3-coming-up {
   display: grid;
   gap: var(--cl-space-md, 1rem);
   grid-template-columns: 1fr;
@@ -1346,32 +1342,62 @@ nav#c3-sidenav a:hover {
   padding: 0;
 }
 @media (min-width: 768px) {
-  .c3-events-coming-up [id^=api_upc_] ul {
+  .c3-events-coming-up .c3-coming-up {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 @media (min-width: 992px) {
-  .c3-events-coming-up [id^=api_upc_] ul {
+  .c3-events-coming-up .c3-coming-up {
     grid-template-columns: repeat(4, 1fr);
   }
 }
-.c3-events-coming-up [id^=api_upc_] li {
+.c3-events-coming-up .c3-coming-up li {
   background-color: #fff;
-  border-block-start: 4px solid var(--caltech-orange, #ff6c0c);
+  border-block-start: 4px solid var(--c3-event-color, var(--caltech-orange, #ff6c0c));
   color: var(--cl-text, #333);
   display: flex;
-  flex-direction: column;
-  gap: var(--cl-space-sm, 0.5rem);
+  gap: var(--cl-space-md, 1rem);
   padding: var(--cl-space-md, 1rem);
 }
-.c3-events-coming-up [id^=api_upc_] a {
+.c3-events-coming-up .c3-coming-up p {
+  margin: 0;
+}
+.c3-events-coming-up .c3-coming-up a {
   color: var(--cl-link, #c75000);
   font-weight: var(--cl-font-weight-heading, 600);
   line-height: var(--cl-line-height-heading, 1.2);
 }
-.c3-events-coming-up [id^=api_upc_] .s-lc-ea-date {
+.c3-events-coming-up .c3-event-date {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  line-height: 1;
+  text-align: center;
+}
+.c3-events-coming-up .c3-event-month {
   color: var(--cl-text-muted, #555);
   font-size: var(--cl-font-size-small, 0.875rem);
+  text-transform: uppercase;
+}
+.c3-events-coming-up .c3-event-day {
+  font-size: var(--cl-font-size-h3, 1.5rem);
+  font-weight: var(--cl-font-weight-heading, 600);
+}
+.c3-events-coming-up .c3-event-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.c3-events-coming-up .c3-event-category,
+.c3-events-coming-up .c3-event-time {
+  color: var(--cl-text-muted, #555);
+  font-size: var(--cl-font-size-small, 0.875rem);
+}
+.c3-events-coming-up .c3-event-category {
+  font-weight: var(--cl-font-weight-heading, 600);
+}
+.c3-events-coming-up .c3-coming-up-empty {
+  margin: 0;
 }
 
 .c3-events-categories {
