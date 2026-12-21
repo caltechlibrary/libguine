@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/427ded9 */
+/* see https://github.com/caltechlibrary/libguine/commit/2bcb4e2 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -49,7 +49,7 @@ a:not(.btn):focus:not(:focus-visible) {
   outline: none;
 }
 
-body {
+html body {
   font-family: "Hind", sans-serif;
 }
 
@@ -1306,6 +1306,72 @@ nav#c3-sidenav a:hover {
 }
 .c3-events-coming-up a {
   color: #fff;
+}
+.c3-events-coming-up .s-lib-box {
+  position: relative;
+}
+.c3-events-coming-up .c3-calendar-button {
+  border: 1px solid #fff;
+  display: inline-block;
+  margin-block-start: var(--cl-space-md, 1rem);
+  padding: var(--cl-space-sm, 0.5rem) var(--cl-space-md, 1rem);
+  text-decoration: none;
+}
+.c3-events-coming-up .c3-calendar-button::before {
+  content: "\f073";
+  font-family: FontAwesome;
+  margin-inline-end: var(--cl-space-sm, 0.5rem);
+}
+.c3-events-coming-up .c3-calendar-button:hover, .c3-events-coming-up .c3-calendar-button:focus-visible {
+  text-decoration: underline 0.1em;
+}
+@media (min-width: 768px) {
+  .c3-events-coming-up .c3-calendar-button {
+    margin-block-start: 0;
+    position: absolute;
+    inset-block-start: 0.5rem;
+    inset-inline-end: 0;
+  }
+}
+.c3-events-coming-up [id^=api_upc_] h3,
+.c3-events-coming-up [id^=api_upc_] br {
+  display: none;
+}
+.c3-events-coming-up [id^=api_upc_] ul {
+  display: grid;
+  gap: var(--cl-space-md, 1rem);
+  grid-template-columns: 1fr;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 768px) {
+  .c3-events-coming-up [id^=api_upc_] ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 992px) {
+  .c3-events-coming-up [id^=api_upc_] ul {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.c3-events-coming-up [id^=api_upc_] li {
+  background-color: #fff;
+  border-block-start: 4px solid var(--caltech-orange, #ff6c0c);
+  color: var(--cl-text, #333);
+  display: flex;
+  flex-direction: column;
+  gap: var(--cl-space-sm, 0.5rem);
+  padding: var(--cl-space-md, 1rem);
+}
+.c3-events-coming-up [id^=api_upc_] a {
+  color: var(--cl-link, #c75000);
+  font-weight: var(--cl-font-weight-heading, 600);
+  line-height: var(--cl-line-height-heading, 1.2);
+}
+.c3-events-coming-up [id^=api_upc_] .s-lc-ea-date {
+  color: var(--cl-text-muted, #555);
+  font-size: var(--cl-font-size-small, 0.875rem);
 }
 
 .c3-events-categories {
