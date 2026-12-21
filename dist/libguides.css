@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/2be9b4b */
+/* see https://github.com/caltechlibrary/libguine/commit/427ded9 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -1265,6 +1265,25 @@ nav#c3-sidenav a:hover {
 }
 .c3-events #s-lg-col-35 {
   --c3-category-color: var(--hibiscus, #a02276);
+}
+
+.c3-events.c3-landing .c3-page-title {
+  background: none;
+  color: inherit;
+  text-align: start;
+}
+.c3-events.c3-landing .c3-page-title h1 {
+  color: var(--cl-text, #181c32);
+  display: block;
+  margin: 0 0 var(--cl-space-md, 1rem);
+  padding: 0;
+}
+.c3-events.c3-landing #c3-introduction-row {
+  padding-block: 0;
+}
+.c3-events.c3-landing .c3-description {
+  font-size: inherit;
+  margin-block: 0 var(--cl-space-lg, 1.5rem);
 }
 
 .c3-events-coming-up {
