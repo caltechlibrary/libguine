@@ -2,16 +2,16 @@
 
 .c3-events {
   #s-lg-col-31 {
-    --c3-category-color: var(--jungle, #{$jungle});
+    --c3-category-color: var(--mulled, #{$mulled});
   }
   #s-lg-col-32 {
-    --c3-category-color: var(--chelsea, #{$chelsea});
+    --c3-category-color: var(--jungle, #{$jungle});
   }
   #s-lg-col-34 {
-    --c3-category-color: var(--hibiscus, #{$hibiscus});
+    --c3-category-color: var(--chelsea, #{$chelsea});
   }
   #s-lg-col-35 {
-    --c3-category-color: var(--mulled, #{$mulled});
+    --c3-category-color: var(--hibiscus, #{$hibiscus});
   }
 }
 
@@ -102,6 +102,10 @@
       margin-inline-end: var(--cl-space-sm, 0.5rem);
     }
   }
+  p:has(> .c3-calendar-link) {
+    margin-block: auto 0;
+    margin-inline: 0;
+  }
   .c3-calendar-link {
     align-items: center;
     background-color: var(--c3-category-color);
@@ -112,6 +116,10 @@
     margin-inline: calc(var(--cl-space-lg, 1.5rem) * -1);
     padding: var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
     text-decoration: none;
+    &::before {
+      content: "\f073";
+      font-family: FontAwesome;
+    }
     &::after {
       content: "›";
       font-size: var(--cl-font-size-large, 1.125rem);
