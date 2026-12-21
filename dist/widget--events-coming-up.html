@@ -1,0 +1,17 @@
+<!-- see https://github.com/caltechlibrary/libguine/commit/f6c1c49 -->
+
+<div id="events-coming-up" aria-live="polite"></div>
+<a class="c3-calendar-button" href="https://libcal.caltech.edu/calendar?cid=3754">View Events &amp; Workshop Calendar</a>
+<script>
+  async function fetchComingUp() {
+    try {
+      let response = await fetch('https://software.library.caltech.edu/libguine/events/coming-up.html');
+      if (response.ok) {
+        document.getElementById('events-coming-up').innerHTML = await response.text();
+      }
+    } catch (e) {
+      console.log('fetchComingUp error:' + e);
+    }
+  }
+  fetchComingUp();
+</script>

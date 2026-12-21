@@ -1,0 +1,70 @@
+name: Build & Deploy Upcoming Events
+on:
+  schedule:
+    # every 15 minutes during work hours Monday–Friday (UTC)
+    # (becomes complicated due to DST & the Los Angeles time zone)
+    - cron: '*/15 15-23 * * 1-5'
+    - cron: '*/15 0-2 * * 2-6'
+    # once a day otherwise
+    - cron: '8 8 * * *'
+  workflow_dispatch:
+# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
+permissions:
+  contents: write  # write is required to commit changes
+  pages: write
+  id-token: write
+# NOTE deployment concurrency is handled in fragments.yml
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      changes: ${{ steps.commit.outputs.changed }}
+      stale: ${{ steps.live.outputs.stale }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.x
+        uses: actions/setup-python@v5
+        with:
+          python-version: 3.x
+
+      - name: Build upcoming events fragment from the LibCal API
+        env:
+          LIBCAL_CLIENT_ID: ${{ secrets.LIBCAL_API_CLIENT_ID_UPCOMING_EVENTS }}
+          LIBCAL_CLIENT_SECRET: ${{ secrets.LIBCAL_API_CLIENT_SECRET_UPCOMING_EVENTS }}
+        run: python .github/workflows/events.py
+
+      - name: Configure Git identity
+        run: |
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+      - name: Commit changes
+        id: commit
+        run: echo "changed=false" >> $GITHUB_OUTPUT;
+          git add fragments/events;
+          if ! git diff --staged --quiet;
+          then
+            git commit -m "update events fragment";
+            git push;
+            echo "changed=true" >> $GITHUB_OUTPUT;
+          fi;
+          git log -1;
+      - name: Check live fragments
+        id: live
+        run: |
+          echo "stale=false" >> $GITHUB_OUTPUT
+          for f in fragments/events/*.html; do
+            if ! curl -fsS "https://software.library.caltech.edu/libguine/${f#fragments/}?t=$(date +%s)" | cmp -s - "$f"; then
+              echo "stale: $f"
+              echo "stale=true" >> $GITHUB_OUTPUT
+              break
+            fi
+          done
+  deploy:
+    needs: build
+    if: needs.build.outputs.changes == 'true' || needs.build.outputs.stale == 'true'
+    permissions:
+      contents: read  # required by fragments.yml
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/fragments.yml
