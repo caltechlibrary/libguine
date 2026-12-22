@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/525cf29 */
+/* see https://github.com/caltechlibrary/libguine/commit/479340c */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -297,6 +297,9 @@ body {
 @media (min-width: 768px) {
   .branding .input-group {
     width: 33vw;
+  }
+  .branding .list-inline-item:not(:last-child) {
+    margin-inline-end: 11px;
   }
 }
 .branding .dropdown-toggle {
