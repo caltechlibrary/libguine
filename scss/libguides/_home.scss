@@ -46,6 +46,17 @@
     background-color: rgba(255, 255, 255, 0.1);
     padding-block: 0;
   }
+  @media (max-width: 767px) {
+    .navbar {
+      background-color: transparent;
+    }
+    .navbar-toggler {
+      margin-block-end: 8px;
+    }
+    .branding > div:has(> nav[aria-label="Accounts"]) {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+  }
 }
 
 #home-bg .navbar-toggler,

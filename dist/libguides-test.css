@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/6e9445c */
+/* see https://github.com/caltechlibrary/libguine/commit/3a8745c */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -250,6 +250,10 @@ body {
   text-decoration: underline;
 }
 
+.branding nav a:not(.btn), .branding nav a:not(.btn):visited, .branding nav a:not(.btn):active, .branding nav a:not(.btn):focus, .branding nav a:not(.btn):hover {
+  color: #333;
+}
+
 .branding .fa-search {
   height: 32px;
   top: unset;
@@ -292,6 +296,44 @@ body {
   }
   .branding .input-group {
     width: calc(50vw - 15px);
+  }
+}
+@media (max-width: 767px) {
+  .branding {
+    flex-wrap: wrap;
+  }
+  .branding > div:has(> nav[aria-label=Accounts]) {
+    background-color: rgba(0, 0, 0, 0.05);
+    flex: 0 0 100%;
+    margin-block-start: 8px;
+    padding-block: 4px;
+    width: 100%;
+  }
+  .branding nav[aria-label=Accounts] .list-inline {
+    align-items: center;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    margin-block-end: 0;
+  }
+  .branding nav[aria-label=Accounts] .dropdown-toggle {
+    align-items: center;
+    display: flex;
+    padding-block: 6px;
+    padding-inline: 8px;
+  }
+  .branding nav[aria-label=Accounts] .fa-search {
+    display: block;
+    height: auto;
+    line-height: 1;
+  }
+}
+@media (max-width: 359px) {
+  .branding nav[aria-label=Accounts] .list-inline-item:not(:last-child) {
+    margin-inline-end: 6px;
+  }
+  .branding nav[aria-label=Accounts] .dropdown-toggle {
+    padding-inline: 4px;
   }
 }
 @media (min-width: 768px) {
@@ -344,6 +386,7 @@ body {
   float: none;
   font-size: larger;
   margin: 0 15px;
+  border-color: currentColor;
   color: #000;
 }
 .navbar-toggler:focus:not(:focus-visible) {
@@ -2158,6 +2201,17 @@ a.post-title:visited:hover,
 #home-bg .navbar {
   background-color: rgba(255, 255, 255, 0.1);
   padding-block: 0;
+}
+@media (max-width: 767px) {
+  #home-bg .navbar {
+    background-color: transparent;
+  }
+  #home-bg .navbar-toggler {
+    margin-block-end: 8px;
+  }
+  #home-bg .branding > div:has(> nav[aria-label=Accounts]) {
+    background-color: rgba(255, 255, 255, 0.1);
+  }
 }
 
 #home-bg .navbar-toggler,
