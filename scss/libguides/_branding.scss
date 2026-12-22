@@ -90,6 +90,9 @@ $branding-link-color: $text-color;
   .branding .input-group {
     width: calc(33vw);
   }
+  .branding .list-inline-item:not(:last-child) {
+    margin-inline-end: 11px;
+  }
 }
 
 // BS5 additions
