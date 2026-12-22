@@ -19,7 +19,8 @@
       <div class="col-sm-8">
         <nav class="float-end" aria-label="Accounts">
           <ul class="list-inline">
-            <li class="list-inline-item"><a href="/borrow/accounts"><span class="d-none d-md-inline">My Library </span>Accounts</a></li>
+            <li class="list-inline-item"><a href="https://research.ebsco.com/c/za4th4?acr_values=guest">LibSearch</a></li>
+            <li class="list-inline-item"><a href="https://docuserve.library.caltech.edu/illiad">DocuServe</a></li>
             <li class="list-inline-item"><a href="/about/contact-us">Contact<span class="d-none d-md-inline"> Us</span></a></li>
             <li class="list-inline-item"><a href="/about/support">Support<span class="d-none d-md-inline"> Us</span></a></li>
             <li class="list-inline-item">

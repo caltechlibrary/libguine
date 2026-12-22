@@ -38,6 +38,15 @@ $branding-link-color: $text-color;
 .branding nav a:hover {
   text-decoration: underline;
 }
+.branding nav a:not(.btn) {
+  &,
+  &:visited,
+  &:active,
+  &:focus,
+  &:hover {
+    color: $branding-link-color;
+  }
+}
 .branding .fa-search {
   height: 32px;
   top: unset;
@@ -86,9 +95,54 @@ $branding-link-color: $text-color;
     width: calc(50vw - 15px); // TODO $grid-gutter-width
   }
 }
+@media (max-width: 767px) {
+  .branding {
+    flex-wrap: wrap;
+  }
+  .branding > div:has(> nav[aria-label="Accounts"]) {
+    background-color: rgba(0, 0, 0, 0.05);
+    flex: 0 0 100%;
+    margin-block-start: 8px;
+    padding-block: 4px;
+    width: 100%;
+  }
+  .branding nav[aria-label="Accounts"] {
+    .list-inline {
+      align-items: center;
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: flex-end;
+      margin-block-end: 0;
+    }
+    .dropdown-toggle {
+      align-items: center;
+      display: flex;
+      padding-block: 6px;
+      padding-inline: 8px;
+    }
+    .fa-search {
+      display: block;
+      height: auto;
+      line-height: 1;
+    }
+  }
+}
+@media (max-width: 359px) {
+  .branding nav[aria-label="Accounts"] {
+    .list-inline-item:not(:last-child) {
+      margin-inline-end: 6px;
+    }
+    .dropdown-toggle {
+      padding-inline: 4px;
+    }
+  }
+}
 @media (min-width: 768px) { // TODO $screen-sm-min
   .branding .input-group {
     width: calc(33vw);
+  }
+  .branding .list-inline-item:not(:last-child) {
+    margin-inline-end: 11px;
   }
 }
 
