@@ -65,6 +65,13 @@
     margin-block-start: var(--cl-space-md, 1rem);
     padding: var(--cl-space-sm, 0.5rem) var(--cl-space-md, 1rem);
     text-decoration: none;
+    &,
+    &:visited,
+    &:active,
+    &:focus,
+    &:hover {
+      color: #fff;
+    }
     &::before {
       content: "\f073";
       font-family: FontAwesome;
@@ -227,27 +234,148 @@
     margin-inline: 0;
   }
   .c3-calendar-link {
-    align-items: center;
-    background-color: var(--c3-category-color);
-    color: #fff;
-    display: flex;
-    gap: var(--cl-space-sm, 0.5rem);
     margin-block-start: auto;
     margin-inline: calc(var(--cl-space-lg, 1.5rem) * -1);
-    padding: var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
-    text-decoration: none;
-    &::before {
-      content: "\f073";
-      font-family: FontAwesome;
+  }
+}
+
+.c3-events .c3-calendar-link {
+  align-items: center;
+  background-color: var(--c3-category-color);
+  display: flex;
+  gap: var(--cl-space-sm, 0.5rem);
+  padding: var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
+  text-decoration: none;
+  &,
+  &:visited,
+  &:active,
+  &:focus,
+  &:hover {
+    color: #fff;
+  }
+  &::before {
+    content: "\f073";
+    font-family: FontAwesome;
+  }
+  &::after {
+    content: "›";
+    font-size: var(--cl-font-size-large, 1.125rem);
+    margin-inline-start: auto;
+  }
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline 0.1em;
+  }
+}
+
+.c3-category {
+  &.c3-research-skills {
+    --c3-category-color: var(--mulled, #{$mulled});
+  }
+  &.c3-library-events {
+    --c3-category-color: var(--jungle, #{$jungle});
+  }
+  &.c3-software-data {
+    --c3-category-color: var(--chelsea, #{$chelsea});
+  }
+  &.c3-techhub-events {
+    --c3-category-color: var(--hibiscus, #{$hibiscus});
+  }
+  .c3-section {
+    border-block-start: 2px solid var(--c3-category-color);
+    margin-block-start: 2rem;
+    padding-block-start: 2rem;
+  }
+  .c3-cards {
+    display: grid;
+    gap: var(--cl-space-md, 1rem);
+    grid-template-columns: 1fr;
+    margin-block: var(--cl-space-lg, 1.5rem);
+    @media (min-width: 576px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    &::after {
-      content: "›";
+  }
+  .c3-card {
+    border: 2px solid color-mix(in srgb, var(--c3-category-color) 50%, #fff);
+    padding: 1.25rem;
+    h3 {
+      color: var(--tarawera, #{$tarawera});
+      font-size: var(--cl-font-size-h4, 1.25rem);
+      margin: 0 0 var(--cl-space-sm, 0.5rem);
+    }
+    p {
+      margin: 0;
+    }
+  }
+  .c3-outcomes {
+    margin-block: var(--cl-space-md, 1rem) 2rem;
+    summary {
+      color: var(--cl-link, #{$burnt});
+      cursor: pointer;
       font-size: var(--cl-font-size-large, 1.125rem);
-      margin-inline-start: auto;
+      font-weight: 500;
+      &:hover {
+        text-decoration: underline;
+      }
     }
-    &:hover,
+    &[open] summary {
+      margin-block-end: var(--cl-space-md, 1rem);
+    }
+  }
+  summary:focus-visible {
+    outline: 3px solid var(--c3-category-color);
+    outline-offset: 3px;
+  }
+  .c3-request {
+    background-color: var(--tarawera, #{$tarawera});
+    color: #fff;
+    display: grid;
+    gap: var(--cl-space-md, 1rem);
+    grid-template-columns: 1fr;
+    margin-block: 2rem;
+    padding: 1.75rem;
+    @media (min-width: 576px) {
+      align-items: center;
+      column-gap: 2rem;
+      grid-template-columns: 1fr auto;
+      row-gap: 0;
+    }
+    h2 {
+      color: #fff;
+      margin: 0 0 var(--cl-space-sm, 0.5rem);
+    }
+    p {
+      color: #fff;
+      margin: 0;
+    }
+    p:has(> .c3-button) {
+      @media (min-width: 576px) {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+      }
+    }
+  }
+  .c3-button {
+    border: 1px solid #fff;
+    display: inline-block;
+    padding: 0.6rem 1.1rem;
+    text-decoration: none;
+    &,
+    &:visited {
+      color: #fff;
+    }
+    &:active,
+    &:focus,
+    &:hover {
+      background-color: #fff;
+      color: var(--tarawera, #{$tarawera});
+    }
     &:focus-visible {
-      text-decoration: underline 0.1em;
+      outline: 3px solid #fff;
+      outline-offset: 3px;
     }
+  }
+  .c3-calendar-link {
+    margin-block-start: var(--cl-space-lg, 1.5rem);
   }
 }
