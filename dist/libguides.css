@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/413d18b */
+/* see https://github.com/caltechlibrary/libguine/commit/d588086 */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -1629,7 +1629,7 @@ nav#c3-sidenav a:hover {
   display: grid;
   gap: var(--cl-space-md, 1rem);
   grid-template-columns: 1fr;
-  margin-block: 2rem;
+  margin-block: 2rem var(--cl-space-md, 1rem);
   padding: 1.75rem;
 }
 @media (min-width: 576px) {
@@ -1673,6 +1673,9 @@ nav#c3-sidenav a:hover {
 }
 .c3-category .c3-calendar-link {
   margin-block-start: var(--cl-space-lg, 1.5rem);
+}
+.c3-category > :last-child {
+  margin-block-end: 0;
 }
 
 .c3-events.c3-content .s-lib-box-collapsible {
