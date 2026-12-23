@@ -334,7 +334,7 @@
     display: grid;
     gap: var(--cl-space-md, 1rem);
     grid-template-columns: 1fr;
-    margin-block: 2rem;
+    margin-block: 2rem var(--cl-space-md, 1rem);
     padding: 1.75rem;
     @media (min-width: 576px) {
       align-items: center;
@@ -379,5 +379,34 @@
   }
   .c3-calendar-link {
     margin-block-start: var(--cl-space-lg, 1.5rem);
+  }
+  > :last-child {
+    margin-block-end: 0;
+  }
+}
+
+.c3-events.c3-content .s-lib-box-collapsible {
+  background-color: transparent;
+  border: 0;
+  box-shadow: none;
+  .s-lib-box-title {
+    background-color: transparent;
+    border: 0;
+    color: var(--cl-text, #181c32);
+    margin-block: 3rem var(--cl-space-md, 1rem);
+    padding: 0;
+  }
+  .s-lib-box-collapse-toggle {
+    background-color: transparent;
+    color: inherit;
+    cursor: default;
+    font: inherit;
+    pointer-events: none;
+  }
+  .s-lib-box-collapse-icon {
+    display: none;
+  }
+  .s-lib-box-content {
+    padding: 0;
   }
 }
