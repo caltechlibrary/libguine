@@ -1,4 +1,4 @@
-/* see https://github.com/caltechlibrary/libguine/commit/07a6ec6 */
+/* see https://github.com/caltechlibrary/libguine/commit/d32297e */
 
 /* common/_base.scss */
 h1, .s-lib-header h1, .h1 {
@@ -1363,6 +1363,9 @@ nav#c3-sidenav a:hover {
   padding: var(--cl-space-sm, 0.5rem) var(--cl-space-md, 1rem);
   text-decoration: none;
 }
+.c3-events-coming-up .c3-calendar-button, .c3-events-coming-up .c3-calendar-button:visited, .c3-events-coming-up .c3-calendar-button:active, .c3-events-coming-up .c3-calendar-button:focus, .c3-events-coming-up .c3-calendar-button:hover {
+  color: #fff;
+}
 .c3-events-coming-up .c3-calendar-button::before {
   content: "\f073";
   font-family: FontAwesome;
@@ -1531,27 +1534,145 @@ nav#c3-sidenav a:hover {
   margin-inline: 0;
 }
 .c3-events-categories .c3-calendar-link {
-  align-items: center;
-  background-color: var(--c3-category-color);
-  color: #fff;
-  display: flex;
-  gap: var(--cl-space-sm, 0.5rem);
   margin-block-start: auto;
   margin-inline: calc(var(--cl-space-lg, 1.5rem) * -1);
-  padding: var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
+}
+
+.c3-events .c3-calendar-link {
+  align-items: center;
+  background-color: var(--c3-category-color);
+  display: flex;
+  gap: var(--cl-space-sm, 0.5rem);
+  padding: var(--cl-space-md, 1rem) calc(var(--cl-space-lg, 1.5rem) * 2) var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
+  position: relative;
   text-decoration: none;
 }
-.c3-events-categories .c3-calendar-link::before {
+.c3-events .c3-calendar-link, .c3-events .c3-calendar-link:visited, .c3-events .c3-calendar-link:active, .c3-events .c3-calendar-link:focus, .c3-events .c3-calendar-link:hover {
+  color: #fff;
+}
+.c3-events .c3-calendar-link::before {
   content: "\f073";
   font-family: FontAwesome;
 }
-.c3-events-categories .c3-calendar-link::after {
+.c3-events .c3-calendar-link::after {
   content: "›";
   font-size: var(--cl-font-size-large, 1.125rem);
-  margin-inline-start: auto;
+  inset-block-start: 50%;
+  inset-inline-end: var(--cl-space-lg, 1.5rem);
+  position: absolute;
+  transform: translateY(-50%);
 }
-.c3-events-categories .c3-calendar-link:hover, .c3-events-categories .c3-calendar-link:focus-visible {
+.c3-events .c3-calendar-link:hover, .c3-events .c3-calendar-link:focus-visible {
   text-decoration: underline 0.1em;
+}
+
+.c3-category.c3-research-skills {
+  --c3-category-color: var(--mulled, #644b78);
+}
+.c3-category.c3-library-events {
+  --c3-category-color: var(--jungle, #19747d);
+}
+.c3-category.c3-software-data {
+  --c3-category-color: var(--chelsea, #4d7b2f);
+}
+.c3-category.c3-techhub-events {
+  --c3-category-color: var(--hibiscus, #a02276);
+}
+.c3-category .c3-section {
+  margin-block-start: 3rem;
+}
+.c3-category .c3-cards {
+  display: grid;
+  gap: var(--cl-space-md, 1rem);
+  grid-template-columns: 1fr;
+  margin-block: var(--cl-space-lg, 1.5rem);
+}
+@media (min-width: 576px) {
+  .c3-category .c3-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.c3-category .c3-card {
+  border: 2px solid color-mix(in srgb, var(--c3-category-color) 50%, #fff);
+  padding: 1.25rem;
+}
+.c3-category .c3-card h3 {
+  color: var(--tarawera, #062e47);
+  font-size: var(--cl-font-size-h4, 1.25rem);
+  margin: 0 0 var(--cl-space-sm, 0.5rem);
+}
+.c3-category .c3-card p {
+  margin: 0;
+}
+.c3-category .c3-outcomes {
+  margin-block: var(--cl-space-md, 1rem) 2rem;
+}
+.c3-category .c3-outcomes summary {
+  color: var(--cl-link, #c75000);
+  cursor: pointer;
+  font-size: var(--cl-font-size-large, 1.125rem);
+  font-weight: 500;
+}
+.c3-category .c3-outcomes summary:hover {
+  text-decoration: underline;
+}
+.c3-category .c3-outcomes[open] summary {
+  margin-block-end: var(--cl-space-md, 1rem);
+}
+.c3-category summary:focus-visible {
+  outline: 3px solid var(--c3-category-color);
+  outline-offset: 3px;
+}
+.c3-category .c3-request {
+  background-color: var(--tarawera, #062e47);
+  color: #fff;
+  display: grid;
+  gap: var(--cl-space-md, 1rem);
+  grid-template-columns: 1fr;
+  margin-block: 2rem;
+  padding: 1.75rem;
+}
+@media (min-width: 576px) {
+  .c3-category .c3-request {
+    align-items: center;
+    column-gap: 2rem;
+    grid-template-columns: 1fr auto;
+    row-gap: 0;
+  }
+}
+.c3-category .c3-request h2 {
+  color: #fff;
+  margin: 0 0 var(--cl-space-sm, 0.5rem);
+}
+.c3-category .c3-request p {
+  color: #fff;
+  margin: 0;
+}
+@media (min-width: 576px) {
+  .c3-category .c3-request p:has(> .c3-button) {
+    grid-column: 2;
+    grid-row: 1/span 2;
+  }
+}
+.c3-category .c3-button {
+  border: 1px solid #fff;
+  display: inline-block;
+  padding: 0.6rem 1.1rem;
+  text-decoration: none;
+}
+.c3-category .c3-button, .c3-category .c3-button:visited {
+  color: #fff;
+}
+.c3-category .c3-button:active, .c3-category .c3-button:focus, .c3-category .c3-button:hover {
+  background-color: #fff;
+  color: var(--tarawera, #062e47);
+}
+.c3-category .c3-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+.c3-category .c3-calendar-link {
+  margin-block-start: var(--cl-space-lg, 1.5rem);
 }
 
 #s-lg-box-wrapper-34001558 .s-lib-box-content, #s-lg-box-wrapper-33965925 .s-lib-box-content,
