@@ -244,7 +244,8 @@
   background-color: var(--c3-category-color);
   display: flex;
   gap: var(--cl-space-sm, 0.5rem);
-  padding: var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
+  padding: var(--cl-space-md, 1rem) calc(var(--cl-space-lg, 1.5rem) * 2) var(--cl-space-md, 1rem) var(--cl-space-lg, 1.5rem);
+  position: relative;
   text-decoration: none;
   &,
   &:visited,
@@ -260,7 +261,10 @@
   &::after {
     content: "›";
     font-size: var(--cl-font-size-large, 1.125rem);
-    margin-inline-start: auto;
+    inset-block-start: 50%;
+    inset-inline-end: var(--cl-space-lg, 1.5rem);
+    position: absolute;
+    transform: translateY(-50%);
   }
   &:hover,
   &:focus-visible {
@@ -282,9 +286,7 @@
     --c3-category-color: var(--hibiscus, #{$hibiscus});
   }
   .c3-section {
-    border-block-start: 2px solid var(--c3-category-color);
-    margin-block-start: 2rem;
-    padding-block-start: 2rem;
+    margin-block-start: 3rem;
   }
   .c3-cards {
     display: grid;
